@@ -92,11 +92,9 @@ async function visit(place, { spot, words: given, push = true } = {}) {
     caption: given?.caption ?? usual.caption,
     where: given?.where ?? state.words.where,
   };
-  if (explored !== town) {
-    views = [];
-    explored = null;
-    $('places').hidden = true;
-  }
+  views = [];
+  explored = null;
+  $('places').hidden = true;
   state.spot = spot || { lat: town.lat, lon: town.lon, country: town.country, az: 0 };
   $('first').hidden = true;
   $('note').textContent = '';
@@ -296,8 +294,8 @@ async function showPlaces() {
   if (!views.length || explored !== state.town) return;
   const mine = turn;
   const box = $('views');
-  if (box.dataset.for !== `${state.town.lat},${state.town.lon}`) {
-    box.dataset.for = `${state.town.lat},${state.town.lon}`;
+  if ($('places').hidden) {
+    box.dataset.drawn = '';
     box.replaceChildren(
       ...views.map((v, i) =>
         choice('view', i, unbroken(v.from || `Looking ${windName(v.az)}`), '<canvas width="2" height="3"></canvas>'),
@@ -309,8 +307,9 @@ async function showPlaces() {
   document.querySelectorAll('input[name=view]').forEach((i, k) => {
     i.checked = k === same;
   });
-  const style = [box.dataset.for, state.palette, state.sky].join();
+  const style = `${state.palette}, ${state.sky}`;
   if (box.dataset.drawn === style) return;
+  box.dataset.drawn = ''; // until all of them are finished
   const canvases = box.querySelectorAll('canvas');
   for (const [i, spot] of views.entries()) {
     try {
@@ -422,8 +421,9 @@ function readLink(link) {
   for (const k of ['palette', 'sky', 'format']) if (l[k]) state[k] = l[k];
   state.peaks = l.peaks;
   if (l.town) {
+    const town = { ...l.town, spots: handPicked(l.town) };
     // The usual size is not in the link.
-    Object.assign(state, { town: l.town, spot: l.spot, words: l.words, format: l.format || 'poster' });
+    Object.assign(state, { town, spot: l.spot, words: l.words, format: l.format || 'poster' });
     return l;
   }
   return l.find ? l : null;
