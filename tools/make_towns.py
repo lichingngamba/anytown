@@ -15,6 +15,8 @@ import collections, gzip, io, os, re, sys, unicodedata, zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GONE = {'PPLH', 'PPLQ', 'PPLW', 'PPLCH'}                     # historical, abandoned, destroyed
 SPLIT = 15000
+REMARK = re.compile(r' ?(\[.*|\(historical\)|\([^)]*)$')       # at the end of a name: [Fraccionamiento], (historical), an open bracket
+UNFIT = re.compile(r'\||\?|DUPLICATE OF|\bCERESO\b|^Ninguno ', re.I)   # our own separator, lost letters, notes, prisons, places without a name
 FAMOUS, WORLD = 150000, 'en de fr es it pt nl pl ru ja zh ar'.split()   # big cities can also be found in these languages
 
 # On a poster "Cluj · Romania" looks better than "Cluj County · Romania". But "Free State" must stay as it is.
@@ -25,6 +27,9 @@ NEEDED = set('''North South East West Northern Southern Eastern Western Central 
 
 
 def fold(s): return ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if not unicodedata.combining(c))
+
+
+def tidy(name): return REMARK.sub('', ' '.join(name.replace('_', ' ').split()))
 
 
 def notes(name):
@@ -59,15 +64,15 @@ def main(folder):
     rows = {}
     for line in open(path('cities500.txt'), encoding='utf-8'):
         f = line.rstrip('\n').split('\t')
-        if f[7] in GONE or '|' in f[1]: continue
-        rows[f[0]] = dict(people=int(f[14]), name=f[1], country=f[8], region=f'{f[8]}.{f[10]}', lat=float(f[4]), lon=float(f[5]), more=[])
+        if f[7] in GONE or UNFIT.search(f[1]): continue
+        rows[f[0]] = dict(people=int(f[14]), name=tidy(f[1]), country=f[8], region=f'{f[8]}.{f[10]}', lat=float(f[4]), lon=float(f[5]), more=[])
 
     with zipfile.ZipFile(path('alternateNamesV2.zip')) as z, z.open('alternateNamesV2.txt') as raw:
         for line in io.TextIOWrapper(raw, encoding='utf-8'):
             f = line.rstrip('\n').split('\t'); town = rows.get(f[1])
-            if not town or f[6] == '1' or f[7] == '1' or '|' in f[3] or ',' in f[3] or len(f[3]) > 40: continue
+            if not town or f[6] == '1' or f[7] == '1' or UNFIT.search(f[3]) or ',' in f[3] or len(f[3]) > 40: continue
             language = f[2].split('-')[0]; home = language in languages.get(town['country'], ())
-            if home or (town['people'] >= FAMOUS and language in WORLD): town['more'].append((not home, f[4] != '1', f[3]))
+            if home or (town['people'] >= FAMOUS and language in WORLD): town['more'].append((not home, f[4] != '1', tidy(f[3])))
 
     # Famous villages, mountains and sights that are missing above, and more names for towns.
     called = {}
@@ -90,7 +95,7 @@ def main(folder):
     short = lambda v: f'{v:.3f}'.rstrip('0').rstrip('.')
     parts = [['|'.join(regions[c] for c in used)], []]
     for t in towns:
-        seen, more = {fold(t['name'])}, []
+        seen, more = {fold(t['name']), ''}, []
         for _, _, other in sorted(t['more'], key=lambda m: m[:2]):
             if fold(other) not in seen: seen.add(fold(other)); more.append(other)
         parts[t['people'] < SPLIT].append('|'.join([t['name'], t['country'], str(index.get(t['region'], '')), short(t['lat']), short(t['lon']), str(t.get('shown', round(t['people'] / 1000))), ','.join(more[:14])]).rstrip('|'))

@@ -18,6 +18,14 @@ const inside = (v, low, high, what) => assert.ok(typeof v === 'number' && v >= l
 /** All towns with exactly this name in this country; often there are several. */
 const named = key => towns.find(key, 500).filter(t => `${t.name},${t.country}` === key);
 
+test('names of towns are fit for a poster', async () => {
+  for (const n of [1, 2])
+    for (const line of (await read(`data/towns-${n}.txt`)).split('\n').slice(n === 1 ? 1 : 0)) {
+      const [name] = line.split('|');
+      assert.doesNotMatch(name, /[[\]?_|]|https?:|\(historical\)|\([^)]*$|^\s|\s\s|\s$/, line);
+    }
+});
+
 test('hand-picked views', async () => {
   const { ideas, views } = JSON.parse(await read('data/views.json'));
   const known = ['from', 'sights', 'lat', 'lon', 'az', 'fov', 'eye', 'reach', 'stretch', 'sun', 'horizon'];

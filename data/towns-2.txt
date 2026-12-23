@@ -22,7 +22,7 @@ Salinas da Margarida|BR|356|-12.871|-38.764|15
 Qingshui|CN|623|24.939|98.46|15
 Vagator|IN|1348|15.598|73.745|15
 CIM|GW|1153|11.861|-15.578|15
-Rakvere|EE|883|59.348|26.358|15|Rakvere_vald,Раквере
+Rakvere|EE|883|59.348|26.358|15|Rakvere vald,Раквере
 Bull Run|US|3521|38.784|-77.521|15
 Mukkūdal|IN|1342|8.743|77.522|15
 Valle de Guanape|VE|3567|9.91|-65.674|15
@@ -1294,7 +1294,7 @@ Gadzhiyevo|RU|2691|69.255|33.336|14|Гаджиево,Гаҗиево
 Neunkirchen|DE|732|50.8|8|14
 Maridi|SS|3111|4.917|29.469|14
 Castellanza|IT|1424|45.611|8.896|14
-Kajikazawa|JP|1512|35.55|138.45|14|鰍沢,(鰍沢町
+Kajikazawa|JP|1512|35.55|138.45|14|鰍沢
 Lopatinskiy|RU|2689|55.341|38.724|14|Лопатинский
 Río|GR|1098|38.296|21.785|14|Ρίο,Ρίον
 Toongabbie|AU|150|-33.783|150.95|14
@@ -1799,7 +1799,7 @@ Brunsbüttel|DE|735|53.896|9.105|14
 Kanākir|SY|3135|33.267|36.096|14|كناكر
 Santa Ana|CO|660|9.321|-74.568|14
 Rabūpura|IN|1351|28.252|77.603|14
-Real del Valle (El Paraíso) [Fraccionamiento]|MX|2154|20.546|-103.37|14
+Real del Valle (El Paraíso)|MX|2154|20.546|-103.37|14
 Rāmkola|IN|1351|26.902|83.838|14
 South Venice|US|3485|27.053|-82.424|14
 Cuerámaro|MX|2151|20.626|-101.672|14
@@ -7350,7 +7350,7 @@ Jobner|IN|1341|26.973|75.388|11|जोबनेर,জবনের
 Miesbach|DE|727|47.789|11.834|11
 Vartej|IN|1327|21.739|72.066|11
 Hirao|JP|1492|36.747|138.419|11|平穏
-Ogose|JP|1500|35.959|139.29|11|越生,越生町　,Ogose-machi
+Ogose|JP|1500|35.959|139.29|11|越生,越生町,Ogose-machi
 Amriswil|CH|549|47.547|9.296|11
 Ermoúpolis|GR|1103|37.445|24.943|11|Ερμούπολη,Ερμούπολις,Ermoupoli
 Rastrick|GB|1013|53.692|-1.788|11
@@ -7751,7 +7751,7 @@ Senzoku|JP|1506|35.722|139.792|11|千束
 Amélékia|CI|565|6.83|-3.575|11
 Faxinal dos Guedes|BR|373|-26.853|-52.26|11
 Glubokoye|KZ|1672|50.139|82.311|11|Глубокое,Glūbokoe
-Ogano|JP|1500|36.022|139.003|11|小鹿野,小鹿野町　
+Ogano|JP|1500|36.022|139.003|11|小鹿野,小鹿野町
 São Tiago|BR|363|-20.913|-44.509|11
 Andrott|IN|1332|10.812|73.674|11
 Capilla del Señor|AR|112|-34.292|-59.101|11
@@ -8043,7 +8043,7 @@ Favona|NZ|2328|-36.933|174.8|11
 Mountain Creek|AU|152|-26.703|153.101|11
 Haz-Zebbug|MT||35.872|14.441|11|Ħaż-Żebbuġ
 Sinzheim|DE|726|48.767|8.167|11
-Villas de la Hacienda [Fraccionamiento]|MX|2154|20.531|-103.383|11
+Villas de la Hacienda|MX|2154|20.531|-103.383|11
 Bisert’|RU|2712|56.859|59.053|11|Бисерть
 Central|HK|1165|22.283|114.158|11|中環
 Kezilexilike|CN|609|46.178|89.927|11|克孜勒希力克乡,克孜勒希力克
@@ -9896,7 +9896,7 @@ Norfolk|US|3495|42.12|-71.325|10
 Zürich (Kreis 4) / Langstrasse|CH|555|47.378|8.529|10
 Constantina|BR|370|-27.735|-52.992|10
 Korolevo|UA|3469|48.157|23.138|10|Королево
-la Bisbal d'Empordà|ES|937|41.95|3.05|10|la Bisbal,la  Bisbal,La Bisbal del Ampurdán
+la Bisbal d'Empordà|ES|937|41.95|3.05|10|la Bisbal,La Bisbal del Ampurdán
 Sant'Ambrogio di Valpolicella|IT|1435|45.521|10.836|10
 Senhora dos Remédios|BR|363|-21.028|-43.583|10
 Villa de Reyes|MX|2164|21.803|-100.934|10
@@ -12655,7 +12655,7 @@ Köngen|DE|726|48.683|9.367|9
 Chak One Hundred Twelve -Nine Left|PK|2440|30.536|73.139|9
 Crook|GB|1013|54.713|-1.75|9
 Eforie Sud|RO|2619|44.023|28.649|9
-Minano|JP|1500|36.074|139.1|9|皆野,皆野町　,Minano-machi
+Minano|JP|1500|36.074|139.1|9|皆野,皆野町,Minano-machi
 River Vale|US|3507|40.995|-74.012|9
 Unión Chocó|PA|2365|8.084|-77.535|9
 Vụ Bản|VN|3605|20.464|105.443|9
@@ -16241,7 +16241,7 @@ Tōyako-onsemmachi|JP|1478|42.567|140.817|8
 Boonton|US|3507|40.903|-74.407|8
 Naila|DE|727|50.33|11.705|8
 Perry Heights|US|3511|40.795|-81.473|8
-Rancho Alegre [Fraccionamiento]|MX|2154|20.474|-103.258|8
+Rancho Alegre|MX|2154|20.474|-103.258|8
 Warnemünde|DE|737|54.177|12.084|8
 Červený Kostelec|CZ|717|50.476|16.093|8
 Brandon|GB|1013|52.384|-1.4|8
@@ -18864,7 +18864,7 @@ North Adelaide|AU|153|-34.907|138.591|8
 Winslow|US|3497|44.547|-69.621|8
 Deniliquin|AU|150|-35.532|144.954|8
 Gonzalillo|PA|2362|9.098|-79.513|8
-Paide|EE|880|58.888|25.54|8|Пайде,Paide_vald
+Paide|EE|880|58.888|25.54|8|Пайде,Paide vald
 Patterson Lakes|AU|155|-38.069|145.143|8
 São José da Barra|BR|363|-20.718|-46.311|8
 Donaldsonville|US|3494|30.101|-90.994|8
@@ -19328,7 +19328,7 @@ Rabo de Peixe|PT|2562|37.81|-25.583|8
 Colipapa|PH|2425|9.473|122.562|8
 Jhagrakhand|IN|1352|23.194|82.198|8
 Nakazawa|JP|1492|35.983|138.217|8
-Pope Air Force Base (historical)|US|3503|35.171|-79.01|8
+Pope Air Force Base|US|3503|35.171|-79.01|8
 South Beloit|US|3490|42.493|-89.037|8
 West Kirby|GB|1013|53.373|-3.184|8
 Kampung Pondok Upih|MY|2181|5.337|100.232|8|Pondok Upeh,Pondok Upih
@@ -31047,7 +31047,7 @@ Sarāvān|IR|1382|37.061|49.656|6|سراوان
 Stepnoye Ozero|RU|2652|52.779|79.856|6|Степное Озеро
 Tucunduva|BR|370|-27.657|-54.44|6
 Ḩātim|JO|1461|32.645|35.778|6|حاتم
-Alton North (historical)|US|3519|26.295|-98.304|6
+Alton North|US|3519|26.295|-98.304|6
 Gandino|IT|1424|45.811|9.898|6
 Księże Małe-Księże Wielkie|PL|2445|51.073|17.089|6
 North Ward|AU|152|-19.25|146.815|6
@@ -34147,7 +34147,6 @@ Cerda|IT|1430|37.906|13.815|5
 Khājeh Nafas|IR|1400|36.994|54.095|5|خاجِه نَفَس,خواجه نفس
 Megève|FR|1001|45.857|6.618|5|Megéva
 Ruiselede|BE|251|51.04|3.394|5
-Survepalle Bit ? II|IN|1323|14.269|79.962|5
 Tiradentes do Sul|BR|370|-27.394|-54.087|5
 Zagórz|PL|2453|49.515|22.267|5
 Lake Munmorah|AU|150|-33.197|151.582|5
@@ -35314,7 +35313,7 @@ Godown|TH|3212|13.717|100.5|5
 Gongle Gongye|CN|624|22.585|113.872|5
 Gorodnya|RU|2717|56.706|36.318|5|Городня
 Goth Faridabad|PK|2441|27.458|68.23|5
-Hacienda San Marcos [Fraccionamiento]|MX|2141|21.806|-102.266|5
+Hacienda San Marcos|MX|2141|21.806|-102.266|5
 Hailianting|CN|624|22.534|114.001|5
 Hal’shany|BY|448|54.258|26.014|5|Гольшаны,Гальшаны
 Hikpo / Xikpo|GH|1052|6.049|0.73|5
@@ -39515,7 +39514,7 @@ Rio Branco|BR|362|-15.241|-58.116|4
 Santa Rosa del Conlara|AR|130|-32.343|-65.205|4
 Yaonahuac|MX|2161|19.871|-97.466|4
 Berīs|IR|1379|25.17|61.161|4|بریس پائین
-Campestre las Palomas [Fraccionamiento]|MX|2154|20.818|-103.452|4
+Campestre las Palomas|MX|2154|20.818|-103.452|4
 Claydon|GB|1013|52.107|1.111|4
 Gierle|BE|251|51.269|4.867|4
 Hartley Wintney|GB|1013|51.304|-0.9|4
@@ -41419,7 +41418,6 @@ Kirchberg|DE|727|48.9|13.182|4
 Loseto|IT|1428|41.042|16.849|4
 Pagsanjan|PH|2435|14.273|121.455|4|Paxenheim
 West Jefferson|US|3511|39.945|-83.269|4
-Cereso del Hongo|MX|2142|32.484|-116.251|4
 Chatuzange-le-Goubet|FR|1001|45.004|5.091|4
 Douvaine|FR|1001|46.305|6.304|4
 Emerald Lake Hills|US|3480|37.465|-122.268|4
@@ -44488,7 +44486,7 @@ Cantagalo|BR|363|-18.526|-42.627|4
 Capitão Gervásio Oliveira|BR|367|-8.49|-41.82|4
 Gordola|CH|550|46.183|8.867|4
 Mary Hill|CA|460|49.233|-122.783|4
-Querum -  Wabenkamp|DE|731|52.295|10.568|4
+Querum - Wabenkamp|DE|731|52.295|10.568|4
 San Felipe Teotitlán|MX|2155|19.803|-98.702|4
 Suprunivka|UA|3462|49.578|34.44|4|Супруновка,Супрунівка
 Walthourville|US|3486|31.774|-81.633|4
@@ -44903,7 +44901,7 @@ Gagino|RU|2693|55.231|45.024|4|Гагино
 Goreloye|RU|2713|52.937|41.504|4|Горелое
 Limulan|PH|2431|6.585|124.062|4
 Nadur|MT||36.038|14.294|4|In-Nadur
-Põltsamaa|EE|881|58.653|25.971|4|Пылтсамаа,Põltsamaa_vald
+Põltsamaa|EE|881|58.653|25.971|4|Пылтсамаа,Põltsamaa vald
 Westcourt|AU|152|-16.93|145.753|4
 Wojcieszów|PL|2445|50.952|15.922|4
 Zlaté Hory|CZ|719|50.264|17.396|4
@@ -46789,7 +46787,7 @@ Rochester|US|3524|42.741|-88.224|4
 Saga|CN|610|29.324|85.226|4
 Veltum|NL|2283|51.52|5.96|4
 Villareal|PH|2427|11.566|124.928|4
-Vistas del Maguey [Fraccionamiento]|MX|2154|20.528|-102.523|4
+Vistas del Maguey|MX|2154|20.528|-102.523|4
 Zahānah|TN|3286|37.04|10.039|4
 Anougbakro|CI|565|6.963|-3.745|4
 Château-Landon|FR|991|48.147|2.698|4
@@ -48825,10 +48823,10 @@ Taulov|DK|752|55.546|9.616|4
 Tavşancıl|TR|3341|40.771|29.572|4
 Uyemskiy|RU|2654|64.474|40.852|4|Уемский
 Xylotymbou|CY|708|35.016|33.743|4|Ξυλοτύμβου,Xylotymvou
-ADK (Complexe|CI|556|6.195|-7.096|4
+ADK|CI|556|6.195|-7.096|4
 Biar|ES|941|38.631|-0.765|4
 Bollwiller|FR|996|47.858|7.262|4
-Cristeros [Fraccionamiento]|MX|2154|21.321|-101.973|4
+Cristeros|MX|2154|21.321|-101.973|4
 Five Cays Settlement|TC||21.757|-72.268|4
 Leinhausen|DE|731|52.399|9.671|4
 Manhasset Hills|US|3510|40.759|-73.68|4
@@ -52217,7 +52215,7 @@ Spring City|US|3514|40.177|-75.548|3
 Säynätsalo|FI|969|62.14|25.769|3
 Venetico Marina|IT|1430|38.219|15.366|3
 Zhamashi|CN|602|38.204|100.015|3|扎麻什,扎麻什乡,鸽子洞
-Ōtera|JP|1474|37.558|139.988|3|大寺　
+Ōtera|JP|1474|37.558|139.988|3|大寺
 Bangad|PH|2424|12.161|123.401|3
 Blairsville|US|3514|40.431|-79.261|3
 Brâncoveni|RO|2633|44.317|24.3|3
@@ -52305,7 +52303,7 @@ Mochishche|RU|2695|55.159|83.123|3|Мочище
 North Lakeport|US|3480|39.088|-122.905|3
 Tabaquite|TT|3395|10.388|-61.297|3
 Varhaug|NO|2298|58.618|5.657|3
-Arboledas Paso Blanco [Fraccionamiento]|MX|2141|21.964|-102.302|3
+Arboledas Paso Blanco|MX|2141|21.964|-102.302|3
 Bismark|DE|739|52.661|11.555|3|Bismark (Altmark)
 Flat Rock|US|3503|35.271|-82.442|3
 Galyugayevskaya|RU|2711|43.697|44.934|3|Галюгаевская
@@ -54633,7 +54631,6 @@ Comillas Norte|PH|2421|16.959|120.747|3|Comillas
 Dassendorf|DE|735|53.495|10.36|3
 Douandrou|CI|558|6.534|-7.915|3
 Fairbanks Ranch|US|3480|32.994|-117.187|3
-Lebur Bit ? I|IN|1323|14.504|80.083|3
 Little Canada|CA|463|47.596|-52.717|3
 Munka-Ljungby|SE|2819|56.25|12.967|3
 Para Hills West|AU|153|-34.805|138.643|3
@@ -57221,7 +57218,7 @@ Sennecey-le-Grand|FR|993|46.641|4.867|3
 Shoalhaven Heads|AU|150|-34.851|150.745|3
 Unterneukirchen|DE|727|48.167|12.617|3
 Wallace Bay|MY|2187|4.255|117.668|3
-Zubrzyca Górna|PL|2450|49.562|19.65|3|Zubrzyca  Górna
+Zubrzyca Górna|PL|2450|49.562|19.65|3
 Arc-lès-Gray|FR|993|47.457|5.585|3
 Cherat Cantonement|PK|2439|33.823|71.893|3
 Costa di Mezzate|IT|1424|45.663|9.796|3
@@ -58700,7 +58697,7 @@ New Cebu|PH|2431|7.095|125.034|3
 Neyvo-Rudyanka|RU|2712|57.344|60.134|3|Нейво-Рудянка
 Pleternica|HR|1211|45.289|17.806|3|Плетерница
 Qinglang|CN|613|27.125|108.733|3
-Río Medio [Granja]|MX|2170|19.21|-96.209|3
+Río Medio|MX|2170|19.21|-96.209|3
 Trinity Ville|JM|1451|17.961|-76.514|3
 Unterkirnach|DE|726|48.079|8.366|3
 Upland|US|3514|39.886|-75.774|3
@@ -65478,7 +65475,6 @@ Del Pilar|PH|2432|9.152|125.585|3
 Fundación|DO|765|18.287|-71.181|3
 Juszczyn|PL|2450|49.693|19.691|3
 Maloco|PH|2425|11.783|122.152|3
-Mar?S?|IN|1347|23.261|92.401|3
 Meyenburg|DE|736|53.045|14.237|3
 Mirim Doce|BR|373|-27.196|-50.077|3
 Osceola|US|3524|45.321|-92.705|3
@@ -65817,7 +65813,7 @@ Talang|PH|2423|15.025|120.838|2
 Bor|RU|2730|56.053|90.326|2|Бор
 Buenavista|MX|2155|18.946|-99.657|2
 Buj|HU|1246|48.1|21.65|2
-Cartagena [Fraccionamiento]|MX|2141|21.956|-102.276|2
+Cartagena|MX|2141|21.956|-102.276|2
 Cherryvale|US|3516|33.956|-80.458|2
 Embsen|DE|731|53.176|10.346|2
 Faxe Ladeplads|DK|751|55.22|12.17|2
@@ -66020,7 +66016,6 @@ Khonjesht|IR|1381|30.653|52.671|2|خنجشت
 La Victoria|MX|2172|22.259|-101.629|2
 Magallanes|PH|2421|16.02|120.739|2
 Neumühle|DE|737|53.632|11.371|2
-Ninguno [Centro de Readaptación Social de Atlacholoaya]|MX|2157|18.758|-99.229|2
 Park Ridge|AU|152|-27.717|153.033|2
 Suchilapan del Río|MX|2170|17.386|-94.988|2
 Sāntala|BD|243|23.207|89.177|2
@@ -66248,7 +66243,7 @@ Maribojoc|PH|2426|9.742|123.845|2
 Narlıkuyu|TR|3333|36.443|34.113|2
 Oldisleben|DE|740|51.31|11.171|2
 Pélla|GR|1093|40.762|22.526|2|Πέλλα,Αρχαία Πέλλα
-Rinconada la Loma [Fraccionamiento]|MX|2154|20.454|-103.219|2
+Rinconada la Loma|MX|2154|20.454|-103.219|2
 Saint-Aubin-Sauges|CH|542|46.894|6.773|2
 Saint-Sauveur|FR|993|47.805|6.386|2
 Techaluta de Montenegro|MX|2154|20.072|-103.551|2
@@ -68259,7 +68254,7 @@ El Tablón|CO|642|1.427|-77.097|2
 Eucaliptus|BO|343|-17.583|-67.517|2
 Furuya-hongō|JP|1500|35.905|139.54|2|古谷本郷
 Getap|AM|90|39.764|45.308|2|Գետափ,Getap’
-Hacienda la Cruz [Fraccionamiento]|MX|2162|20.633|-100.263|2
+Hacienda la Cruz|MX|2162|20.633|-100.263|2
 Hidalgo|MX|2172|23.978|-103.66|2
 Holiday Island|US|3478|36.485|-93.732|2
 Kambing|PH|2433|5.946|121.308|2
@@ -71113,7 +71108,6 @@ A Ting|VN|3614|15.986|107.827|2
 Alor Janggus|MY|2174|6.174|100.312|2|Kampung Alor Janggus
 Aneykro|CI|565|6.217|-3.31|2
 Ashburton|US|3496|39.328|-76.672|2
-Cereso 14 (El Amate)|MX|2145|16.595|-93.803|2
 Coatzingo|MX|2161|18.612|-98.173|2
 Cuevas|PH|2432|8.019|126.094|2
 Daga|BT|413|27.075|89.877|2
@@ -73960,7 +73954,7 @@ Gau-Bickelheim|DE|733|49.835|8.021|2
 Ida Grove|US|3488|42.345|-95.472|2
 Kirchgellersen|DE|731|53.231|10.293|2
 Kokhav HaShaẖar|IL|1299|31.96|35.349|2|כוכב השחר,كوخاف هشاحر
-Macario J. Gómez [Colonia]|MX|2141|21.981|-102.251|2
+Macario J. Gómez|MX|2141|21.981|-102.251|2
 Magula|RO|2634|44.932|26.301|2
 Majdal Banī Fāḑil|PS|2542|32.084|35.364|2|مجدل بني فاضل
 Mount Pleasant|AU|155|-37.583|143.867|2
@@ -76689,7 +76683,6 @@ Kpogouin|CI|558|7.599|-7.941|2
 Lampaul-Plouarzel|FR|998|48.447|-4.76|2|Lambaol-Blouarzhel
 Litér|HU|1250|47.101|18.005|2
 Mieders|AT|146|47.167|11.383|2
-Ninguno [CERESO]|MX|2146|28.61|-105.94|2
 Ocean Gate|US|3507|39.927|-74.134|2
 Orval|FR|992|46.726|2.471|2
 Passart|NL|2283|50.924|5.947|2
@@ -77340,7 +77333,7 @@ Senggarang|MY|2173|1.751|103.049|2|新加兰
 Stevenson|US|3477|34.869|-85.839|2
 Tonengo-Casale|IT|1427|45.286|7.94|2
 Valea Viilor|RO|2637|46.083|24.283|2|Nagybaromlak
-Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]|MX|2141|21.831|-102.75|2
+Valle Huejúcar (Fraccionamiento Popular)|MX|2141|21.831|-102.75|2
 Varreddes|FR|991|49.003|2.928|2
 Voivozi|RO|2610|47.216|22.39|2
 Walhur|IN|1333|20.056|76.483|2
@@ -78212,7 +78205,7 @@ Otzing|DE|727|48.761|12.809|2
 Remse|DE|738|50.85|12.567|2
 Santa Juana|MX|2156|19.429|-101.562|2
 Spartak|UA|3449|48.081|37.769|2|Спартак
-Villas Fundadores [Fraccionamiento]|MX|2162|20.378|-99.909|2
+Villas Fundadores|MX|2162|20.378|-99.909|2
 Viöl|DE|735|54.571|9.18|2
 Waldbreitbach|DE|733|50.55|7.417|2
 Argalant|MN|2077|47.942|105.896|2
@@ -80419,7 +80412,7 @@ Jakubov|SK|3039|48.417|16.933|2
 La Cueva|MX|2162|20.484|-100.439|2|Joaquín Herrera
 Novéant-sur-Moselle|FR|996|49.024|6.048|2
 Olšany u Prostějova|CZ|719|49.536|17.165|2
-Paseos de la Providencia [Fraccionamiento]|MX|2141|22.024|-102.277|2
+Paseos de la Providencia|MX|2141|22.024|-102.277|2
 Privetnoye|UA|3455|44.821|34.679|2|Приветное,Привітне
 Ripa Teatina|IT|1416|42.366|14.244|2
 Steinhauer|CA|459|53.462|-113.51|2
@@ -80526,7 +80519,7 @@ Nakagawa|JP|1474|37.472|139.529|2|中川
 Nicolás Bravo|MX|2146|29.351|-107.933|2
 Rijswijk|NL|2284|51.797|5.025|2
 San José Río Manzo|MX|2160|17.67|-95.879|2|San José Río Manso
-San Sebastián [Fraccionamiento]|MX|2141|21.821|-102.271|2
+San Sebastián|MX|2141|21.821|-102.271|2
 Shannon|US|3486|34.337|-85.071|2
 Skjeberg|NO|2297|59.211|11.19|2
 Taraco|PE|2388|-15.298|-69.978|2
@@ -82454,7 +82447,7 @@ Bócsa|HU|1232|46.61|19.484|2
 Chadbourn|US|3503|34.322|-78.827|2
 Chiloeches|ES|935|40.57|-3.16|2
 Daunt Gyi|MM|2060|17.001|95.884|2|​ဒေါင့်ကြီး
-Estates of Fort Lauderdale (historical)|US|3485|26.052|-80.179|2
+Estates of Fort Lauderdale|US|3485|26.052|-80.179|2
 Hnget Pyaw San|MM|2060|16.648|95.946|2|ငှက်ပျောစမ်း
 Hulboaca|MD|1857|47.119|28.798|2|Гульбоака
 Industry|US|3514|40.645|-80.416|2
@@ -84002,7 +83995,7 @@ Furth bei Göttweig|AT|142|48.374|15.614|2
 Geaca|RO|2618|46.867|24.1|2
 Guadalupe|CO|629|6.814|-75.241|2
 Halls Creek|AU|156|-18.225|127.666|2
-Juan Jacobo Torres [Bodega de Totontepec]|MX|2170|18.336|-95.26|2
+Juan Jacobo Torres|MX|2170|18.336|-95.26|2
 Kapaau|US|3487|20.234|-155.802|2
 Kirchheim an der Weinstraße|DE|733|49.537|8.181|2
 Kirkland|US|3490|42.093|-88.851|2
@@ -84808,7 +84801,7 @@ Lumbin|FR|1001|45.31|5.915|2
 Midway|US|3485|28.79|-81.231|2
 Montreuil-sur-Ille|FR|998|48.308|-1.669|2|Mousterel-an-Il
 Pap|HU|1246|48.216|22.145|2
-Rancho Bellavista [Fraccionamiento]|MX|2162|20.607|-100.45|2
+Rancho Bellavista|MX|2162|20.607|-100.45|2
 Reiningue|FR|996|47.752|7.233|2
 Salajwe|BW|434|-23.696|24.717|2
 Spring Park|US|3499|44.935|-93.632|2
@@ -88182,7 +88175,7 @@ Lagunilla|MX|2153|20.344|-99.028|2
 Malé Svatoňovice|CZ|717|50.534|16.05|2
 Montgomery|US|3525|38.18|-81.328|2
 Opprebais|BE|252|50.68|4.798|2
-Paseos de las Haciendas [Fraccionamiento]|MX|2141|21.992|-102.344|2
+Paseos de las Haciendas|MX|2141|21.992|-102.344|2
 Plan de Iguala|MX|2164|22.036|-98.465|2
 Plouezoc'h|FR|998|48.639|-3.823|2
 Racovița|RO|2608|44.971|24.976|2
@@ -88598,7 +88591,6 @@ Blewbury|GB|1013|51.569|-1.233|2
 Cleveland|CA|467|45.667|-72.082|2
 Coux|FR|1001|44.735|4.621|2
 Crécy-sur-Serre|FR|995|49.696|3.625|2
-El CERESO|MX|2151|21.022|-101.689|2
 Kasaba|TR|3312|36.311|29.734|2
 Kasseedorf|DE|735|54.166|10.721|2
 Kesmetepe|TR|3308|37.546|37.842|2
@@ -90045,7 +90037,6 @@ Louvigné-de-Bais|FR|998|48.048|-1.332|2|Louvigneg-Baez
 Mata Obscura|MX|2170|19.218|-96.854|2
 Millersburg|US|3513|44.681|-123.061|2
 Montaigu-de-Quercy|FR|1000|44.34|1.018|2
-Ninguno [CERESO]|MX|2162|20.674|-100.36|2
 Oberwinterthur (Kreis 2) / Hegi|CH|555|47.507|8.771|2
 Ollignies|BE|252|50.688|3.862|2
 Paprotnia|PL|2451|52.205|20.423|2
@@ -92246,7 +92237,7 @@ Suciu de Jos|RO|2629|47.446|23.983|1
 Tonosí|PA|2361|7.407|-80.439|1
 Topsail|CA|463|47.539|-52.933|1
 Uspenka|UA|3449|47.729|38.707|1|Успенка
-Valle de los Girasoles [Fraccionamiento]|MX|2154|20.427|-103.199|1
+Valle de los Girasoles|MX|2154|20.427|-103.199|1
 Vred|FR|995|50.395|3.23|1
 West Ferriday|US|3494|31.64|-91.573|1
 Yae Hpyu Twin|MM|2060|16.621|96.09|1|ရေဖြူတွင်း
@@ -92917,7 +92908,7 @@ Rădești|RO|2623|46.073|27.789|1
 Saint-Martin-du-Manoir|FR|994|49.532|0.238|1
 Santiago|MX|2161|19.812|-97.324|1
 Soussans|FR|999|45.056|-0.7|1
-Taft Southwest (historical)|US|3519|27.974|-97.403|1|Taft Southwest
+Taft Southwest|US|3519|27.974|-97.403|1
 Tohogne|BE|252|50.38|5.479|1
 Tolón|GR|1100|37.52|22.859|1|Tolo,Τολό,Τολόν,Τολo
 Velyka Chernihivka|UA|3458|48.962|39.42|1|Большечерниговка,Велика Чернігівка
@@ -93966,7 +93957,6 @@ Lormaison|FR|995|49.256|2.106|1
 Meligalás|GR|1100|37.217|21.967|1|Μελιγαλάς
 Nakło|PL|2452|50.58|18.118|1
 New Union|US|3518|35.533|-86.081|1
-Nuevo Pumpuapa (Cereso)|MX|2145|14.926|-92.365|1
 Parsons|US|3525|39.096|-79.681|1
 Paslières|FR|1001|45.929|3.497|1
 Postira|HR|1215|43.376|16.631|1
@@ -96495,7 +96485,7 @@ Néa Mádytos|GR|1093|40.623|23.561|1|Νέα Μάδυτος
 Osborne|US|3492|39.439|-98.696|1
 Otrabanda|CW||12.109|-68.938|1
 Pasytsely|UA|3461|47.83|29.684|1|Пасицели
-Pokrovska Bahachka|UA|3462|49.861|33.149|1|Покровская_богачка,Pokrovs’ka Bahachka,Покровська Багачка
+Pokrovska Bahachka|UA|3462|49.861|33.149|1|Покровская богачка,Pokrovs’ka Bahachka,Покровська Багачка
 Račice-Pístovice|CZ|713|49.276|16.881|1
 Ronquières|BE|252|50.609|4.221|1
 Sabile|LV|1802|57.046|22.573|1|Сабиле
@@ -97458,7 +97448,7 @@ Karacaburç|TR|3378|37.226|37.346|1
 Kha Yaik Kha Ni|MM|2060|16.537|96.201|1|ခရိုက်ခနိ
 Kosel|DE|735|54.506|9.757|1
 Krivaya Ruda|UA|3462|49.2|33.717|1|Кривая Руда
-Kryva Ruda|UA|3462|49.513|32.984|1|Кривая_руда,Крива Руда
+Kryva Ruda|UA|3462|49.513|32.984|1|Кривая руда,Крива Руда
 Les Échelles|FR|1001|45.441|5.749|1
 Lianovérgi|GR|1093|40.635|22.508|1|Λιανοβέργιον,Λιανοβέργι,Lianovérgion
 Louis Trichardt Airforce Base|ZA|3700|-23.153|29.704|1
@@ -100619,7 +100609,6 @@ Nonoava|MX|2146|27.472|-106.735|1
 Peştişu Mic|RO|2626|45.8|22.883|1
 Pomoriany|UA|3459|49.642|24.935|1|Поморяни
 Samankaya|TR|3332|36.15|36.128|1
-Sangau ?E?|IN|1347|22.741|93.057|1
 Santa Cruz Escandón|MX|2162|20.416|-99.955|1
 Savigny-en-Véron|FR|992|47.201|0.145|1
 Sundance|US|3526|44.406|-104.376|1
@@ -102292,7 +102281,7 @@ Pulot|PH|2434|17.734|120.712|1|Pollot,Polvt,Polot
 Racławice|PL|2453|50.514|22.166|1
 Rawene|NZ|2336|-35.402|173.503|1
 Rebréchien|FR|992|47.987|2.044|1
-San José de Abajo [Unidad Habitacional]|MX|2170|18.92|-96.964|1
+San José de Abajo|MX|2170|18.92|-96.964|1
 San Miguel del Arenal|MX|2151|20.991|-101.486|1
 Senna Lodigiana|IT|1424|45.15|9.594|1
 Serrano|MX|2151|20.778|-101.395|1
@@ -102660,7 +102649,6 @@ Ayllón|ES|936|41.419|-3.375|1
 Bajč|SK|3041|47.926|18.207|1
 Beaupuy|FR|1000|43.647|1.555|1
 Beşpınar|TR|3371|37.837|41.602|1
-CERESO Nuevo|MX|2165|25.891|-109.042|1
 Cantinella|IT|1418|39.665|16.449|1
 Cunac|FR|1000|43.928|2.221|1
 Dovhopillya|UA|3447|48.072|24.98|1|Довгопілля,Долгополье
@@ -103093,7 +103081,7 @@ Manoharpur|BD|243|23.235|89.241|1|Monoharpur
 Mykolayivka-Novorosiyska|UA|3461|46.134|29.904|1|Миколаївка-Новоросійська,Николаевка-Новороссийская
 Niplé|CI|561|9.487|-5.861|1
 Occimiano|IT|1427|45.06|8.507|1
-Penyabong|MY|2173|1.631|104.147|1|Mukim_Penyabong
+Penyabong|MY|2173|1.631|104.147|1|Mukim Penyabong
 Piazza Brembana|IT|1424|45.948|9.673|1
 Prato|IT|1420|44.716|10.748|1
 Pujaudran|FR|1000|43.591|1.149|1
@@ -103980,7 +103968,7 @@ Kvasy|UA|3469|48.157|24.281|1|Кваси,Квасы
 La Junta|CL|572|-43.974|-72.406|1
 Lagja e Poshtme|RS|2648|42.389|21.73|1
 Lammerenburg|NL|2287|51.467|3.558|1
-Las Yerbitas [Aserradero]|MX|2146|26.08|-106.78|1
+Las Yerbitas|MX|2146|26.08|-106.78|1
 Lavault-Sainte-Anne|FR|1001|46.31|2.6|1
 Le Houga|FR|1000|43.775|-0.181|1
 Lewin Kłodzki|PL|2445|50.406|16.291|1|Lewin
@@ -104574,7 +104562,7 @@ Uzein|FR|999|43.4|-0.433|1
 Virgen|AT|146|47.004|12.457|1
 Zmeu|RO|2628|47.192|27.179|1
 Akasso|CI|563|7.255|-3.209|1
-Alfonso Garzón [Granjas Familiares]|MX|2142|32.547|-116.617|1
+Alfonso Garzón|MX|2142|32.547|-116.617|1
 Allonzier-la-Caille|FR|1001|46.001|6.119|1
 Arzo|CH|550|45.876|8.941|1
 Bad Alexandersbad|DE|727|50.017|12.017|1
@@ -105319,7 +105307,7 @@ Guiapleu|CI|558|7.294|-7.675|1
 Kannonkoski|FI|969|62.967|25.25|1
 Kruhliakivka|UA|3451|49.529|37.715|1|Kruhlyakivka,Кругляківка,Кругляковка
 La Barthe-de-Neste|FR|1000|43.08|0.384|1
-La Esperanza [Granjas Familiares]|MX|2142|32.463|-117.105|1
+La Esperanza|MX|2142|32.463|-117.105|1
 La Méaugon|FR|998|48.498|-2.842|1|Lanvealgon
 Leke|BE|251|51.1|2.891|1
 Lincoln|US|3500|38.391|-93.335|1
@@ -106045,7 +106033,6 @@ Mosfilotí|CY|708|34.953|33.425|1|Μοσφιλωτή
 Moḩammad Qolī Ākhūnd|IR|1400|37.284|55.248|1|محمد قلی آخوند,ایمر,قربان آخوند
 Mézières-en-Brenne|FR|992|46.82|1.211|1
 North Webster|US|3491|41.326|-85.698|1
-Nuevo Cereso Regional de Altamira|MX|2168|22.461|-98.008|1
 Octeyuco Dos Mil|MX|2155|19.963|-99.588|1
 Olho Marinho|PT|2553|39.328|-9.232|1
 Oorbeek|BE|251|50.799|4.892|1
@@ -106617,7 +106604,7 @@ La Guadalupe|MX|2152|16.688|-98.262|1
 La Presita|MX|2165|25.708|-108.585|1
 Lamberhurst|GB|1013|51.1|0.39|1
 Lapwai|US|3489|46.405|-116.805|1
-Las Mercedes [Agropecuaria]|MX|2166|29.364|-110.952|1
+Las Mercedes|MX|2166|29.364|-110.952|1
 Laupāhoehoe|US|3487|19.987|-155.237|1
 Le Châtelet|FR|992|46.642|2.282|1
 Manchenky|UA|3451|49.98|35.858|1|Манченки
@@ -107257,7 +107244,7 @@ Kuindjanda|CI|562|7.734|-5.391|1
 La Paz|CO|648|6.178|-73.589|1
 Lambrinia|IT|1424|45.158|9.527|1
 Langula|DE|740|51.15|10.417|1
-Las Golondrinas [Fraccionamiento]|MX|2154|22.105|-103.254|1
+Las Golondrinas|MX|2154|22.105|-103.254|1
 Linguesso|CI|557|9.206|-7.621|1
 Lipůvka|CZ|713|49.339|16.553|1
 Loma de Guamúchil|MX|2166|27.611|-109.988|1
@@ -109003,7 +108990,7 @@ Nuillé-sur-Vicoin|FR|997|47.985|-0.783|1
 Nzi-Nzi-Blékro|CI|559|7.379|-4|1
 Obfelden / Oberlunnern|CH|555|47.262|8.416|1
 Opatov|CZ|721|49.825|16.505|1
-Paseos del Valle [Fraccionamiento]|MX|2154|20.522|-103.333|1
+Paseos del Valle|MX|2154|20.522|-103.333|1
 Pervomayskiy|RU|2689|55.067|38.665|1|Первомайский
 Prieta|HN|1185|15.581|-86.137|1
 Préchac|FR|999|44.4|-0.354|1
@@ -110020,7 +110007,6 @@ Buissonville|BE|252|50.217|5.2|1
 Bystrytsia|UA|3469|48.469|22.833|1|Бистриця
 Ceja de Bravo|MX|2162|20.381|-100.39|1
 Chunchintok|MX|2144|19.361|-89.582|1|Chunchintoc
-Ciudad Guzmán [CERESO]|MX|2154|19.652|-103.5|1
 Coada Izvorului|RO|2634|44.858|25.819|1
 Cély|FR|991|48.46|2.532|1
 Dabachang|CN|613|27.742|108.343|1
@@ -110874,7 +110860,6 @@ Hochtregist|AT|145|47.1|15.133|1
 Jefferson|US|3506|44.419|-71.475|1
 Juvigny-sous-Andaine|FR|994|48.552|-0.509|1
 Kalbar|AU|152|-27.942|152.624|1
-Kawlchaw ?E?|IN|1347|22.402|92.952|1
 La Mesa de los Conejos|MX|2164|22.103|-101.053|1
 Ljubečna|SI|2833|46.256|15.324|1
 Loma Bonita|MX|2145|17.787|-92.077|1
@@ -111219,7 +111204,7 @@ Saint-Rémy|FR|994|48.94|-0.503|1
 San Diego|MX|2164|21.917|-100.101|1
 San Francisco|MX|2151|21.634|-101.06|1
 San Miguelito|MX|2152|17.636|-101.438|1
-Santa Isabel [Fraccionamiento]|MX|2141|22.081|-102.268|1
+Santa Isabel|MX|2141|22.081|-102.268|1
 Santa María Alotepec|MX|2160|17.094|-95.855|1
 Seneca|US|3514|41.379|-79.704|1
 Sooss|AT|142|47.985|16.217|1
@@ -113664,7 +113649,7 @@ Krzeczowice|PL|2453|49.989|22.464|1
 Kāyetkhāli|BD|243|23.21|89.247|1
 Lake Shore|US|3499|46.486|-94.361|1
 Larmor-Baden|FR|998|47.587|-2.897|1|An Arvor-Baden
-Las Primaveras [Invernadero]|MX|2154|19.695|-103.833|1
+Las Primaveras|MX|2154|19.695|-103.833|1
 Le Malzieu-Ville|FR|1000|44.856|3.33|1
 Luka|UA|3462|50.46|33.289|1|Лука
 Lusanger|FR|997|47.681|-1.588|1|Luzevieg
@@ -117740,7 +117725,7 @@ Drzonowo|PL|2460|54.096|15.436|1
 Ejido Tres Barrancas|MX|2155|19.336|-99.796|1
 Elkhart Lake|US|3524|43.833|-88.018|1
 Emiliano Zapata|MX|2170|19.299|-96.975|1
-Fray Junípero Serra [Fraccionamiento]|MX|2162|20.66|-100.37|1
+Fray Junípero Serra|MX|2162|20.66|-100.37|1
 Ginestar|ES|937|41.042|0.633|1
 Hoheneich|AT|142|48.772|15.029|1
 Hoyos|ES|938|40.172|-6.721|1
@@ -122180,7 +122165,6 @@ Bol’shaya Izhmora|RU|2699|53.555|42.833|1|Большая Ижмора
 Borów|PL|2445|50.883|16.991|1
 Brushy|US|3512|35.557|-94.725|1
 Brzoskwinia|PL|2450|50.094|19.713|1
-CERESO (Para Varones y Mujeres)|MX|2141|21.881|-102.367|1
 Capodimonte|IT|1424|45.467|10.266|1
 Cargnacco|IT|1421|46.004|13.235|1
 Cerete Basso|IT|1424|45.86|9.993|1
@@ -122519,7 +122503,7 @@ Kačerginė|LT|1757|54.933|23.716|1|Качергине
 Kerlaz|FR|998|48.093|-4.273|1
 La Arcina|MX|2151|20.943|-101.613|1
 La Barre-en-Ouche|FR|994|48.946|0.665|1
-La Calera [Fraccionamiento]|MX|2154|21.269|-102.338|1
+La Calera|MX|2154|21.269|-102.338|1
 La Guadalupana|MX|2170|18.134|-94.521|1
 Lobachiv|UA|3457|49.432|29.892|1|Лобачев,Лобачів
 Madonna Pozzo Guacito|IT|1428|40.808|17.451|1
@@ -128880,7 +128864,7 @@ Hulero|MX|2164|21.44|-98.803|1
 Iohanisfeld|RO|2640|45.567|20.863|1
 Kolomatske|UA|3462|49.609|34.768|1|Kulykovka,Kulykovo,Коломацьке,Куликове
 Konuklu|TR|3314|37.882|27.851|1
-La Candelaria [Unidad Habitacional]|MX|2170|18.044|-94.399|1
+La Candelaria|MX|2170|18.044|-94.399|1
 Larga Vista|US|3519|27.499|-99.43|1
 Las Tapias|HN|1190|14.067|-87.282|1
 Las Vueltas|MX|2155|18.903|-99.856|1
@@ -129849,7 +129833,7 @@ Walsleben|DE|736|52.938|12.664|1
 Windfall|US|3491|40.363|-85.956|1
 Wąpielsk|PL|2446|53.138|19.278|1
 ‘En Ha‘Emeq|IL|1296|32.63|35.084|1|עין העמק,En Ha‘Emek
-Acueducto [Fraccionamiento]|MX|2154|19.479|-103.318|1
+Acueducto|MX|2154|19.479|-103.318|1
 Aireys Inlet|AU|155|-38.464|144.104|1|Fairhaven
 Alamito|MX|2147|25.723|-103.304|1
 Alma|US|3492|39.017|-96.289|1
@@ -130440,7 +130424,6 @@ Bonnetan|FR|999|44.821|-0.412|1
 Bray-et-Lû|FR|991|49.138|1.656|1
 Brecciaro|IT|1422|41.631|13.474|1
 Bretenière|FR|993|47.241|5.114|1
-Bualpui NG ?E?|IN|1347|22.518|93.042|1
 Büyük Tokaç|TR|3359|36.753|39.496|1
 Capachique|PE|2380|-7.875|-78.307|1
 Cavanac|FR|1000|43.17|2.323|1
@@ -131061,7 +131044,7 @@ Järpås|SE|2820|58.383|12.967|1
 Kootenai|US|3489|48.31|-116.514|1
 Kuşbaba|TR|3320|37.447|30.428|1
 Kácov|CZ|723|49.778|15.028|1
-La Colorada [Estación de Ferrocarril]|MX|2172|23.809|-102.472|1
+La Colorada|MX|2172|23.809|-102.472|1
 La Estancia|MX|2156|19.588|-101.307|1
 La Estancia de Ayones|MX|2154|20.882|-104.085|1
 Lacken|AT|143|48.382|14.089|1
@@ -131347,7 +131330,7 @@ Păuleasca|RO|2639|43.813|25.457|1
 Reid Hope King|US|3519|25.922|-97.414|1
 Reid Hope King Colonia|US|3519|25.919|-97.414|1
 Richland|US|3498|42.376|-85.455|1
-Rinconada de los Vázquez [Fraccionamiento]|MX|2154|20.713|-102.372|1
+Rinconada de los Vázquez|MX|2154|20.713|-102.372|1
 Rivera Galeana|MX|2145|17.126|-92.783|1
 Russell|US|3495|42.19|-72.859|1
 Río Santiago|MX|2160|18.123|-96.76|1
@@ -131484,7 +131467,7 @@ Guédéguhé|CI|567|6.756|-6.428|1
 Ihan|SI|2952|46.121|14.62|1
 Jigrasheni|GE|1034|41.321|43.543|1|Джиграшени,ჯიგრაშენი
 Kord-e Soflá|IR|1393|32.896|50.787|1|کرد پائین,کرد سفلی
-Kustolovi Kushchi|UA|3462|49.241|34.3|1|Кустоловы_кущи,Кустолові Кущі,Kushchi
+Kustolovi Kushchi|UA|3462|49.241|34.3|1|Кустоловы кущи,Кустолові Кущі,Kushchi
 Lasbordes|FR|1000|43.295|2.046|1
 Lintsi|UA|3469|48.57|22.55|1|Лінці,Линци
 Loma Linda|US|3500|36.991|-94.587|1
@@ -131552,7 +131535,7 @@ Grentheville|FR|994|49.148|-0.287|1
 Gura Dimienii|RO|2616|45.404|26.759|1
 Holsbybrunn|SE|2805|57.433|15.2|1
 Huanacastal|MX|2160|16.474|-94.467|1
-Huertas la Joya [Fraccionamiento Campestre]|MX|2162|20.623|-100.502|1
+Huertas la Joya|MX|2162|20.623|-100.502|1
 Iacobeni|RO|2618|46.67|24.029|1
 Ignacio Zaragoza|MX|2170|19.985|-96.946|1|El Chorro
 Ilișua|RO|2635|47.297|22.84|1
@@ -133525,7 +133508,7 @@ Klingelbach|DE|733|50.276|7.97|1
 Korte|SI|2858|45.491|13.671|1
 Krössenbach|AT|144|47.283|12.817|1
 La Boissière-École|FR|991|48.68|1.651|1
-La Luz [Barrio]|MX|2169|19.317|-98.116|1
+La Luz|MX|2169|19.317|-98.116|1
 La Thuile|IT|1434|45.714|6.951|1
 Lake Pleasant|US|3510|43.471|-74.413|1
 Loipersbach|AT|142|47.717|16.117|1
@@ -133624,7 +133607,7 @@ Metókhion|GR|1100|37.608|22.946|1|Μετόχι,Metochi
 Miahuichán|MX|2152|16.803|-98.809|1
 Mialet|FR|999|45.55|0.904|1
 Milton Ernest|GB|1013|52.193|-0.511|1
-Montebello Della Stanza [Fraccionamiento]|MX|2141|21.936|-102.272|1
+Montebello Della Stanza|MX|2141|21.936|-102.272|1
 Montricher|CH|552|46.6|6.377|1
 Mūrd-e Shahrak|IR|1381|28.869|52.462|1|مورد شهرك,مورج شهرک
 Nuevo Santa Elena de Aceves (El Capricho)|MX|2151|20.474|-101.978|1
@@ -134012,7 +133995,7 @@ Paso Blanco|MX|2170|19.868|-96.873|1
 Piedra del Tambor|MX|2160|16.659|-97.522|1
 Piegaro|IT|1433|42.966|12.084|1
 Pigna|IT|1423|43.932|7.661|1
-Residencial San Nicolás [Baños la Cantera]|MX|2141|21.851|-102.356|1
+Residencial San Nicolás|MX|2141|21.851|-102.356|1
 Rosenheim|DE|733|50.712|7.851|1
 Saint-Cybardeaux|FR|999|45.768|-0.029|1
 San José|MX|2161|20.564|-97.701|1
@@ -134020,7 +134003,7 @@ Santa Cruz Moxolahuac|MX|2161|19.448|-98.545|1
 Sassay|FR|992|47.394|1.441|1
 Segersäng|SE|2818|59.028|17.934|1
 Sevenans|FR|993|47.587|6.866|1
-Solidaridad [Fraccionamiento]|MX|2154|21.173|-102.475|1
+Solidaridad|MX|2154|21.173|-102.475|1
 South Vinemont|US|3477|34.239|-86.864|1
 Stockbridge|GB|1013|51.114|-1.488|1
 Strodes Mills|US|3514|40.551|-77.673|1
@@ -135726,7 +135709,7 @@ Marcellus|FR|999|44.48|0.078|1
 Milford|US|3519|32.125|-96.945|1
 Mogoșești|RO|2629|47.582|23.399|1
 Mânăstioara|RO|2621|44.613|25.425|1
-Nahui Ollin [Fraccionamiento]|MX|2162|20.505|-99.889|1
+Nahui Ollin|MX|2162|20.505|-99.889|1
 Neuberg|AT|144|47.45|13.483|1
 Nicholson|US|3514|41.626|-75.78|1
 Oakhill|GB|1013|51.224|-2.526|1
@@ -139448,7 +139431,7 @@ Nueva Granada|MX|2145|14.983|-92.283|1
 Olcenengo|IT|1427|45.363|8.31|1
 Otvovice|CZ|723|50.212|14.273|1
 Point Hope|US|3476|68.349|-166.735|1
-Puerta del Sol [Fraccionamiento]|MX|2154|20.431|-103.237|1
+Puerta del Sol|MX|2154|20.431|-103.237|1
 Puțureni|RO|2612|48.114|26.834|1
 Rocchenere|IT|1430|37.974|15.376|1
 Rysakovo|UA|3455|45.652|34.327|1|Рысаково,Рисакове
@@ -143253,7 +143236,7 @@ Enoree|US|3516|34.657|-81.965|1
 Fingal Head|AU|150|-28.202|153.565|1
 Fonteno|IT|1424|45.759|10.019|1
 Framfield|GB|1013|50.963|0.128|1
-Francisco Villa [Fraccionamiento]|MX|2151|20.938|-100.734|1
+Francisco Villa|MX|2151|20.938|-100.734|1
 Fremont|US|3524|44.26|-88.865|1
 Fânațe|RO|2629|47.533|23.767|1|Kővárfonác
 Gomo|CI|562|7.423|-5.072|1
@@ -145991,7 +145974,7 @@ Round Hill|US|3521|39.133|-77.769|1
 Roșcani|RO|2623|45.913|28.023|1
 Río Seco 3ra. Sección (La Playita)|MX|2167|18.164|-93.259|1
 Saint-Vincent|BE|252|49.677|5.475|1
-Salvador Esquer Apodaca [Unidad Habitacional]|MX|2170|18.957|-96.72|1
+Salvador Esquer Apodaca|MX|2170|18.957|-96.72|1
 San Antonio Millet|MX|2171|20.973|-89.398|1
 San Jacinto Chilateca|MX|2160|16.84|-96.684|1
 San Jerónimo|MX|2153|20.235|-98.847|1
@@ -147698,7 +147681,7 @@ Pignataro Interamna|IT|1422|41.439|13.786|1
 Pingelshagen|DE|737|53.683|11.335|1
 Pongokofikro|CI|559|7.783|-4.433|1
 Presinge|CH|537|46.22|6.255|1
-Pánuco (La Pitahaya) [Nuevo Centro de Población]|MX|2170|21.946|-98.137|1
+Pánuco (La Pitahaya)|MX|2170|21.946|-98.137|1
 Pšov|CZ|716|50.052|13.171|1
 Querobal|PE|2380|-7.841|-77.935|1
 Renmark North|AU|153|-34.126|140.713|1
@@ -148350,7 +148333,7 @@ Fleury-en-Bière|FR|991|48.446|2.549|1
 Great Tey|GB|1013|51.899|0.749|1
 Grottaccia|IT|1425|43.346|13.273|1
 Guanajuatito (Cerrito de la Cruz)|MX|2164|21.81|-100.76|1
-Hacienda Santa Rosa [Fraccionamiento]|MX|2162|20.767|-100.438|1
+Hacienda Santa Rosa|MX|2162|20.767|-100.438|1
 Halle|DE|731|52.422|8.92|1
 Heroyske|UA|3452|46.515|31.893|1|Heroys’ke,Heroiske,Геройське,Геройское
 High Bonnybridge|GB|1015|55.993|-3.876|1
@@ -148947,7 +148930,7 @@ Landrethun-lès-Ardres|FR|995|50.825|1.96|1
 Lautersheim|DE|733|49.587|8.098|1
 Lawrenceville|US|3514|41.998|-77.126|1
 Loma Bonita|MX|2161|18.409|-97.032|1
-Los Naranjos [Fraccionamiento]|MX|2160|17.786|-97.777|1
+Los Naranjos|MX|2160|17.786|-97.777|1
 Loučany|CZ|719|49.602|17.083|1
 Loveday|AU|153|-34.283|140.433|1
 Marchington|GB|1013|52.875|-1.802|1
@@ -150949,7 +150932,7 @@ San Fidenzio|IT|1435|45.216|11.518|1
 San Pablo|BZ|458|16.612|-88.58|1
 Sankt Leonhard bei Freistadt|AT|143|48.444|14.678|1
 Santa Croce del Sannio|IT|1419|41.388|14.732|1
-Santa Rosa (Real Tulipanes) [Fraccionamiento]|MX|2154|20.573|-103.376|1
+Santa Rosa (Real Tulipanes)|MX|2154|20.573|-103.376|1
 Severynivka|UA|3461|46.827|30.581|1|Северинівка,Севериновка
 Sinchi Roca|PE|2387|-4.882|-80.435|1
 Slatina|RO|2608|45.357|24.802|1
@@ -154196,7 +154179,7 @@ Krinída|GR|1093|40.995|23.984|1|Κρηνίδα,Κρηνίς
 Käärdi|EE|888|58.208|26.411|1|Кяэрди
 Köprübaşı Mahallesi|TR|3379|40.467|42.803|1
 La Colombe|FR|994|48.875|-1.181|1
-La Fortuna [Fraccionamiento]|MX|2154|20.485|-103.396|1
+La Fortuna|MX|2154|20.485|-103.396|1
 La Purísima|MX|2156|19.307|-101.893|1
 Lacroix-Barrez|FR|1000|44.778|2.636|1
 Le Change|FR|999|45.197|0.895|1
@@ -154908,7 +154891,7 @@ Valea Lungului|RO|2622|44.351|23.667|1
 Valeč|CZ|715|49.144|16.036|1
 Verosvres|FR|993|46.4|4.433|1
 Villa Nueva|MX|2160|16.561|-97.824|1
-Villas Fontana [Fraccionamiento]|MX|2162|20.659|-100.407|1
+Villas Fontana|MX|2162|20.659|-100.407|1
 Villejésus|FR|999|45.895|0.03|1
 Vícov|CZ|719|49.488|16.96|1
 Wachstedt|DE|740|51.3|10.25|1
@@ -156832,7 +156815,6 @@ Montlaur|FR|1000|43.13|2.558|1
 Morsbronn-les-Bains|FR|996|48.902|7.744|1
 México Nuevo Uno (México Nuevo)|MX|2172|23.181|-103.016|1
 Māsūleh|IR|1382|37.155|48.99|1|ماسوله
-Ninguno [Granja]|MX|2154|21.891|-101.747|1
 Nizas|FR|1000|43.513|3.408|1
 Osteno|IT|1424|46.007|9.084|1
 Ostrowite|PL|2458|53.42|19.274|1
@@ -163372,7 +163354,7 @@ Olteni|RO|2621|44.848|25.398|1
 Paragonah|US|3520|37.886|-112.775|1
 Paraíso (El Tinto)|MX|2167|17.587|-91.143|1
 Pedernales|MX|2146|28.412|-107.108|1
-Pedrito [Estación]|MX|2154|21.134|-101.914|1
+Pedrito|MX|2154|21.134|-101.914|1
 Poienari|RO|2608|45.317|24.65|1
 Ponuga|PA|2364|7.883|-80.977|1
 Potrero Segundo|MX|2170|21.354|-98.269|1
@@ -163449,7 +163431,7 @@ Băbiceni|RO|2612|47.754|27.075|1
 Băltăgești|RO|2619|44.483|28.194|1
 Běstvina|CZ|721|49.837|15.596|1
 Camazzole|IT|1435|45.647|11.699|1
-Campestre Erandeni [Club]|MX|2156|19.754|-101.188|1
+Campestre Erandeni|MX|2156|19.754|-101.188|1
 Castellace|IT|1418|38.317|15.94|1
 Castello di Pratofontana|IT|1420|44.74|10.671|1
 Centreville|CA|462|46.43|-67.711|1
@@ -164192,7 +164174,7 @@ Schwerzenbach / Widacher|CH|555|47.382|8.657|1
 Schœnau|FR|996|48.223|7.647|1
 Seuzach Dorf / Pünten-Ifang|CH|555|47.537|8.729|1
 Sillapata|PE|2377|-9.758|-76.774|1
-Solidaridad [Fraccionamiento]|MX|2141|21.887|-102.706|1
+Solidaridad|MX|2141|21.887|-102.706|1
 Sot de Ferrer|ES|941|39.8|-0.4|1
 Standing Pine|US|3501|32.68|-89.454|1
 Suslănești|RO|2608|45.239|25.12|1
@@ -175817,7 +175799,7 @@ Bodak|ID|1265|-8.654|116.31|0
 Bode Osi|NG|2246|7.749|4.228|0
 Bodeh|ID|1257|-6.836|111.132|0
 Bodenham|GB|1013|52.15|-2.683|0
-Bodenteich|DE|731|52.831|10.682|0|Bad Bodenteich,Bodenteich [< a. 1998]
+Bodenteich|DE|731|52.831|10.682|0|Bad Bodenteich
 Bodinga|NG|2255|12.844|5.15|0
 Bodoquena|BR|360|-20.551|-56.676|0
 Bodzechów|PL|2457|50.907|21.437|0
