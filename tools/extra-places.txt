@@ -1,0 +1,143 @@
+# Places that GeoNames does not list as towns with people, and more names for those it does. Used by make_towns.py.
+#
+# A new place:   name|country|region|lat|lon|rank (as if it had that many thousand people)|other names
+# The region is one that GeoNames knows, or the town in which a sight stands.
+# More names:    +name|country|region|other names      (the region may be empty if there is only one, or you mean the biggest)
+
+# Villages and mountains
+Hallstatt|AT|Upper Austria|47.562|13.649|1
+Manarola|IT|Liguria|44.107|9.728|1|Cinque Terre
+Wengen|CH|Bern|46.606|7.921|1
+Mürren|CH|Bern|46.559|7.892|1
+Gimmelwald|CH|Bern|46.547|7.894|1
+Geiranger|NO|Møre og Romsdal|62.102|7.207|1
+Flåm|NO|Vestland|60.862|7.115|1
+Lukla|NP||27.689|86.731|1
+Castle Combe|GB|England|51.493|-2.229|1
+Bibury|GB|England|51.758|-1.832|1
+Aït Benhaddou|MA||31.047|-7.129|1
+Ny-Ålesund|SJ||78.925|11.922|1
+Mount Cook Village|NZ|Canterbury|-43.733|170.096|1|Aoraki
+Milford Sound|NZ|Southland|-44.671|167.926|20|Piopiotahi
+Matterhorn|CH|Valais|45.976|7.659|300|Cervino,Cervin
+Mount Everest|NP||27.988|86.925|500|Sagarmatha,Chomolungma,सगरमाथा
+K2|PK||35.883|76.513|300
+Mount Fuji|JP||35.361|138.728|500|Fujisan,富士山
+Kilimanjaro|TZ||-3.076|37.353|300|Mount Kilimanjaro
+Denali|US|Alaska|63.069|-151.006|300|Mount McKinley
+Mount Rainier|US|Washington|46.852|-121.76|300
+Yosemite Valley|US|California|37.722|-119.646|300|Half Dome,El Capitan
+Monument Valley|US|Utah|36.983|-110.1|300
+Grand Canyon|US|Arizona|36.066|-112.117|300
+Machu Picchu|PE||-13.163|-72.546|300
+Torres del Paine|CL||-51|-73|300
+Uluru|AU|Northern Territory|-25.345|131.036|300|Ayers Rock
+Neuschwanstein|DE|Bavaria|47.558|10.749|300|Neuschwanstein Castle,Schloss Neuschwanstein
+Mont-Saint-Michel|FR|Normandy|48.636|-1.511|300|Mont St Michel,Mont Saint Michel
+Tre Cime di Lavaredo|IT|Veneto|46.617|12.3|100|Drei Zinnen
+
+# Famous sights. The views that show them are marked with "sights" in data/views.json.
+Taj Mahal|IN|Agra|27.175|78.042|50|ताज महल
+Westerkerk|NL|Amsterdam|52.374|4.884|50
+Acropolis|GR|Athens|37.971|23.726|50|Parthenon,Ακρόπολη
+Sagrada Família|ES|Barcelona|41.404|2.174|50
+Brandenburg Gate|DE|Berlin|52.516|13.378|50|Brandenburger Tor
+Museum Island|DE|Berlin|52.52|13.398|50|Museumsinsel,Berlin Cathedral,Berliner Dom
+Berlin TV Tower|DE|Berlin|52.521|13.409|50|Fernsehturm,Berliner Fernsehturm,Berlin Television Tower
+Table Mountain|ZA|Cape Town|-33.963|18.403|50|Tafelberg
+Mont Blanc|FR|Chamonix-Mont-Blanc|45.833|6.865|50|Monte Bianco
+Aiguille du Midi|FR|Chamonix-Mont-Blanc|45.879|6.887|50
+Burj Khalifa|AE|Dubai|25.197|55.274|50|برج خليفة
+Burj Al Arab|AE|Dubai|25.141|55.185|50|برج العرب
+Edinburgh Castle|GB|Edinburgh|55.949|-3.2|50
+Fitz Roy|AR|El Chaltén|-49.271|-73.043|50|Cerro Fitz Roy,Mount Fitz Roy
+Florence Cathedral|IT|Florence|43.773|11.256|50|Duomo di Firenze,Santa Maria del Fiore
+Ponte Vecchio|IT|Florence|43.768|11.253|50
+Victoria Peak|HK|Hong Kong|22.276|114.145|50|The Peak,太平山
+Diamond Head|US|Honolulu|21.262|-157.806|50|Lēʻahi
+Nordkette|AT|Innsbruck|47.31|11.39|50
+Hagia Sophia|TR|Istanbul|41.009|28.98|50|Ayasofya
+Blue Mosque|TR|Istanbul|41.005|28.977|50|Sultanahmet Camii,Sultan Ahmed Mosque
+Maiden's Tower|TR|Istanbul|41.021|29.004|50|Kız Kulesi
+Ortaköy Mosque|TR|Istanbul|41.047|29.027|50|Ortaköy Camii
+Bosphorus Bridge|TR|Istanbul|41.045|29.034|50|15 July Martyrs Bridge,Boğaziçi Köprüsü
+Yasaka Pagoda|JP|Kyoto|34.999|135.779|50|八坂の塔
+To-ji|JP|Kyoto|34.98|135.748|50|To-ji Temple,東寺
+Belém Tower|PT|Lisbon|38.692|-9.216|50|Torre de Belém
+Ponte 25 de Abril|PT|Lisbon|38.69|-9.177|50|25 de Abril Bridge
+Big Ben|GB|London|51.501|-0.125|50|Elizabeth Tower,Houses of Parliament,Palace of Westminster
+Tower Bridge|GB|London|51.505|-0.075|50
+The Shard|GB|London|51.504|-0.087|50
+St Paul's Cathedral|GB|London|51.514|-0.098|50
+Griffith Observatory|US|Los Angeles|34.118|-118.3|50
+Mitre Peak|NZ|Milford Sound|-44.632|167.858|50|Rahotu
+Frauenkirche|DE|Munich|48.139|11.574|50|Munich Frauenkirche
+Olympiapark|DE|Munich|48.175|11.552|50|Olympic Park Munich,Olympiaturm
+Vesuvius|IT|Naples|40.822|14.426|50|Vesuvio,Mount Vesuvius
+Statue of Liberty|US|New York City|40.689|-74.045|50
+Brooklyn Bridge|US|New York City|40.706|-73.997|50
+Eiffel Tower|FR|Paris|48.858|2.294|50|Tour Eiffel,Eiffelturm,Torre Eiffel,Эйфелева башня,エッフェル塔,埃菲尔铁塔
+Notre-Dame de Paris|FR|Paris|48.853|2.35|50|Notre-Dame
+Prague Castle|CZ|Prague|50.091|14.4|50|Pražský hrad
+Charles Bridge|CZ|Prague|50.086|14.411|50|Karlův most
+Christ the Redeemer|BR|Rio de Janeiro|-22.952|-43.21|50|Cristo Redentor,Corcovado
+Sugarloaf Mountain|BR|Rio de Janeiro|-22.949|-43.156|50|Pão de Açúcar,Sugar Loaf
+Colosseum|IT|Rome|41.89|12.492|50|Colosseo,Coliseum
+St. Peter's Basilica|VA|Rome|41.902|12.453|50|Basilica di San Pietro,San Pietro
+Castel Sant'Angelo|IT|Rome|41.903|12.466|50
+Golden Gate Bridge|US|San Francisco|37.82|-122.479|50|Golden Gate
+Bay Bridge|US|San Francisco|37.798|-122.378|50
+Space Needle|US|Seattle|47.62|-122.349|50
+Marina Bay Sands|SG|Singapore|1.284|103.861|50|Marina Bay
+Stockholm City Hall|SE|Stockholm|59.327|18.055|50|Stockholms stadshus
+Gamla Stan|SE|Stockholm|59.325|18.071|50
+Sydney Opera House|AU|Sydney|-33.857|151.215|50|Opera House
+Sydney Harbour Bridge|AU|Sydney|-33.852|151.211|50|Harbour Bridge
+Tokyo Skytree|JP|Tokyo|35.71|139.811|50|Skytree,東京スカイツリー
+Tokyo Tower|JP|Tokyo|35.659|139.745|50|東京タワー
+Rainbow Bridge|JP|Tokyo|35.637|139.763|50|レインボーブリッジ
+Lions Gate Bridge|CA|Vancouver|49.315|-123.138|50
+St. Mark's Square|IT|Venice|45.434|12.338|50|Piazza San Marco,St. Mark's Campanile,Doge's Palace
+San Giorgio Maggiore|IT|Venice|45.429|12.343|50
+St. Stephen's Cathedral|AT|Vienna|48.208|16.373|50|Stephansdom
+Prater|AT|Vienna|48.217|16.396|50|Riesenrad,Wiener Riesenrad
+United States Capitol|US|Washington|38.89|-77.009|50|US Capitol,Capitol Hill
+Washington Monument|US|Washington|38.889|-77.035|50|National Mall
+Grossmünster|CH|Zürich|47.37|8.544|50
+
+# What people also call towns and islands. The search shows the name they typed on the poster, except for capitals such as NYC.
++New York City|US||NYC
++Los Angeles|US||LA
++San Francisco|US||SF
++Philadelphia|US||Philly
++New Orleans|US||NOLA
++South Lake Tahoe|US||Lake Tahoe
++Jackson|US|Wyoming|Jackson Hole,Grand Teton
++Edgartown|US|Massachusetts|Martha's Vineyard
++Ho Chi Minh City|VN||Saigon
++Hạ Long|VN||Ha Long Bay,Halong Bay
++Mumbai|IN||Bombay
++Chennai|IN||Madras
++Guangzhou|CN||Canton
++Denpasar|ID||Bali
++Istanbul|TR||Constantinople
++Göreme|TR||Cappadocia
++Firá|GR||Santorini
++Kalampáka|GR||Meteora
++Palma|ES||Mallorca,Majorca
++Funchal|PT||Madeira
++Como|IT||Lake Como
++Riva del Garda|IT||Lake Garda
++Positano|IT||Amalfi Coast
++Cortina d'Ampezzo|IT||Dolomites
++Bled|SI||Lake Bled
++Luzern|CH||Lake Lucerne
++Reine|NO|Nordland|Lofoten
++Portree|GB||Isle of Skye
++Drumnadrochit|GB||Loch Ness
++Fort William|GB||Ben Nevis
++Keswick|GB||Lake District
++Kirkwall|GB||Orkney
++Lerwick|GB||Shetland
++Papeete|PF||Tahiti
++Vaitape|PF||Bora Bora

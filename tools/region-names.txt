@@ -1,0 +1,194 @@
+# Better names for some regions, because they stand on the posters: with all their accents, in English where English
+# has a name for them, and as short as possible. Used by make_towns.py.
+#
+# country|name in GeoNames (words such as "Province" may be left out)|better name
+
+# Europe
+DE|Baden-Wurttemberg|Baden-Württemberg
+DE|Rheinland-Pfalz|Rhineland-Palatinate
+CH|Basel-City|Basel-Stadt
+CH|Saint Gallen|St. Gallen
+ES|Castille and León|Castile and León
+ES|Castille-La Mancha|Castile-La Mancha
+IT|Basilicate|Basilicata
+IT|The Marches|Marche
+PL|Kujawsko-Pomorskie|Kuyavia-Pomerania
+CZ|Carlsbad|Karlovy Vary
+CZ|Moravian-Silesian Region|Moravia-Silesia
+CZ|South Bohemian Region|South Bohemia
+CZ|South Moravian|South Moravia
+CZ|Vysocina|Vysočina
+HU|Bekes|Békés
+RO|Arges|Argeș
+RO|Maramureş|Maramureș
+FI|Paijat-Hame|Päijät-Häme
+LV|Liepaja|Liepāja
+LV|Madonas novads|Madona
+LV|Preiļu novads|Preiļi
+LV|Saldus Rajons|Saldus
+LV|Talsu novads|Talsi
+LT|Siauliai|Šiauliai
+LT|Telsiai|Telšiai
+SI|Sentjur|Šentjur
+ME|Opština Kolašin|Kolašin
+ME|Opština Nikšić|Nikšić
+ME|Opština Plav|Plav
+ME|Opština Plužine|Plužine
+ME|Opština Šavnik|Šavnik
+ME|Opština Žabljak|Žabljak
+MK|Grad Skopje|Skopje
+XK|Pec|Peja
+MD|Raionul Edineţ|Edineț
+MD|Raionul Ocniţa|Ocnița
+MD|Stefan-Voda|Ștefan Vodă
+BY|Grodnenskaya|Grodno
+BY|Homyel’ Voblasc’|Gomel
+CY|Ammochostos|Famagusta
+CY|Keryneia|Kyrenia
+CY|Larnaka|Larnaca
+CY|Pafos|Paphos
+TR|Canakkale|Çanakkale
+RU|Arkhangelskaya|Arkhangelsk
+RU|Buryatiya|Buryatia
+RU|Chuvash Republic|Chuvashia
+RU|Ingushetiya|Ingushetia
+RU|Kabardino-Balkariya|Kabardino-Balkaria
+RU|Kalmykiya|Kalmykia
+RU|Karachayevo-Cherkesiya|Karachay-Cherkessia
+RU|Khakasiya|Khakassia
+RU|Leningradskaya Oblast'|Leningrad Oblast
+RU|Mariy-El|Mari El
+RU|Mordoviya|Mordovia
+RU|Oryol oblast|Oryol
+RU|Stavropol Kray|Stavropol
+RU|Tyva|Tuva
+RU|Udmurtiya|Udmurtia
+RU|Zabaykalskiy (Transbaikal) Kray|Zabaykalsky
+
+# Asia
+AZ|Baki|Baku
+IR|Māzandarān|Mazandaran
+JP|Hyōgo|Hyogo
+KH|Ŏtâr Méanchey|Oddar Meanchey
+KP|Kangwŏn-do|Kangwon
+KP|P'yŏngan-bukto|North Pyongan
+KP|Yanggang-do|Ryanggang
+KR|Chungcheongnam-do|South Chungcheong
+KR|Gangwon-do|Gangwon
+KR|Gyeonggi-do|Gyeonggi
+KR|Gyeongsangbuk-do|North Gyeongsang
+KR|Gyeongsangnam-do|South Gyeongsang
+KR|Jeju-do|Jeju
+KR|Jeollabuk-do|North Jeolla
+KR|Jeollanam-do|South Jeolla
+KR|Sejong-si|Sejong
+KW|Al Aḩmadī|Al Ahmadi
+KW|Mubārak al Kabīr|Mubarak Al-Kabeer
+KZ|Atyrau Oblisi|Atyrau
+LA|Loungnamtha|Luang Namtha
+LA|Oudômxai|Oudomxay
+LA|Phôngsali|Phongsaly
+LA|Xiagnabouli|Xaignabouli
+LA|Xékong|Sekong
+MN|Central Aimak|Töv
+MN|East Aimak|Dornod
+MN|East Gobi Aymag|Dornogovi
+MN|Govĭ-Sumber|Govisümber
+MN|Middle Govĭ|Dundgovi
+MN|Ömnögovĭ|Ömnögovi
+NP|Gandaki Pradesh|Gandaki
+NP|Karnali Pradesh|Karnali
+NP|Sudurpashchim Pradesh|Sudurpashchim
+QA|Baladiyat ad Dawhah|Doha
+QA|Baladiyat ar Rayyan|Al Rayyan
+QA|Madinat ash Shamal|Al Shamal
+SA|'Asir|Asir
+SY|Rif-dimashq|Rif Dimashq
+TH|Ranong province|Ranong
+TW|Takao|Kaohsiung
+VN|Bac Ninh|Bắc Ninh
+VN|Ca Mau|Cà Mau
+VN|Can Tho City|Cần Thơ
+VN|Da Nang City|Da Nang
+VN|Dak Lak|Đắk Lắk
+VN|Dong Nai|Đồng Nai
+VN|Dong Thap|Đồng Tháp
+VN|Hai Phong|Hải Phòng
+VN|Ho Chi Minh City (HCMC)|Ho Chi Minh City
+VN|Khanh Hoa|Khánh Hòa
+VN|Lam Dong|Lâm Đồng
+VN|Lao Cai|Lào Cai
+VN|Ninh Binh|Ninh Bình
+VN|Phu Tho|Phú Thọ
+VN|Quang Ngai|Quảng Ngãi
+VN|Quang Tri|Quảng Trị
+VN|Tay Ninh|Tây Ninh
+VN|Thai Nguyen|Thái Nguyên
+VN|Tuyen Quang|Tuyên Quang
+VN|Vinh Long|Vĩnh Long
+YE|Amanat Alasimah|Sanaa City
+YE|Aḑ Ḑāli‘|Ad Dali
+YE|Dhamār|Dhamar
+YE|Laḩij|Lahij
+YE|Ma’rib|Marib
+YE|Muhafazat Hadramaout|Hadramaut
+YE|Ta‘izz|Taiz
+YE|Şa‘dah|Saada
+YE|Ḩajjah|Hajjah
+
+# Africa
+CI|Abidjan Autonomous District|Abidjan
+DZ|Ghardaia|Ghardaïa
+DZ|Medea|Médéa
+DZ|Naama|Naâma
+DZ|Saida|Saïda
+ET|Bīnshangul Gumuz|Benishangul-Gumuz
+ET|Central Ethiopia Regional State|Central Ethiopia
+ET|Oromiya|Oromia
+ET|South Ethiopia Regional State|South Ethiopia
+ET|South West Ethiopia Peoples' Region|South West Ethiopia
+ET|Āfar|Afar
+GA|Ngouni|Ngounié
+KE|Elegeyo-Marakwet|Elgeyo-Marakwet
+KE|Murang'A|Murang'a
+KE|Nyamira county|Nyamira
+KE|Tana River County|Tana River
+KE|Tharaka - Nithi|Tharaka-Nithi
+NG|Cross River State|Cross River
+NG|FCT|Federal Capital Territory
+SD|Al Qaḑārif|Al Qadarif
+SN|Kedougou|Kédougou
+SN|Thies|Thiès
+ZW|Mashonaland East Province|Mashonaland East
+ZW|Matabeleland South Province|Matabeleland South
+
+# America
+AR|Cordoba|Córdoba
+AR|Entre Rios|Entre Ríos
+AR|Neuquen|Neuquén
+AR|Rio Negro|Río Negro
+AR|Tucuman|Tucumán
+CL|Araucania|Araucanía
+CL|Biobio|Biobío
+CL|Valparaiso|Valparaíso
+CO|Bogota D.C.|Bogotá D.C.
+CO|San Andres y Providencia|San Andrés y Providencia
+EC|Canar|Cañar
+GT|Suchitepeque|Suchitepéquez
+PA|Embera|Emberá
+PE|Ancash|Áncash
+PE|Junin|Junín
+PY|Asuncion|Asunción
+PY|Central Department|Central
+SV|Ahuachapan|Ahuachapán
+SV|Cabanas|Cabañas
+SV|Cuscatlan|Cuscatlán
+SV|La Union|La Unión
+SV|Morazan|Morazán
+SV|Usulutan|Usulután
+TT|Diego Martin Regional Corporation|Diego Martin
+TT|Sangre Grande Regional Corporation|Sangre Grande
+TT|Siparia Regional Corporation|Siparia
+
+# Oceania
+NZ|Manawatu-Wanganui|Manawatū-Whanganui

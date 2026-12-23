@@ -1,0 +1,20 @@
+name: A landmark is missing
+description: A famous building that is only a plain box so far
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Which building?
+      placeholder: CN Tower, Toronto
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to a poster it should be on
+      description: Press "Copy link" on the page and paste it here.
+  - type: textarea
+    id: size
+    attributes:
+      label: What do you know about its size and shape?
+      description: Its height and width in metres, and what makes people recognise it. CONTRIBUTING.md shows how to draw it yourself.

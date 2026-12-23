@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anytown – travel posters of any town on Earth</title>
+<meta name="description" content="Type a town and get a vintage travel poster of it, drawn in your browser from real maps: real hills, real water, real buildings. Free, open source, no account.">
+<meta property="og:title" content="Anytown – travel posters of any town on Earth">
+<meta property="og:description" content="Type a town and get a vintage travel poster of it, drawn from real maps. Free and open source.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://lichingngamba.github.io/anytown/examples/sheet.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/league-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/anytown-small.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="src/main.js"></script>
+</head>
+<body>
+
+<main>
+  <section id="stage" aria-label="The poster">
+    <figure id="frame">
+      <img id="first" alt="" fetchpriority="high">
+      <canvas id="picture" role="img" aria-label="Travel poster"></canvas>
+    </figure>
+    <script>
+      // The first poster is on show before anything else has loaded.
+      if (!location.hash) document.getElementById('first').src = 'examples/matterhorn.webp';
+    </script>
+    <div id="below">
+      <p id="status" aria-hidden="true"></p>
+      <p id="spoken" role="status"></p>
+      <p id="note"></p>
+    </div>
+  </section>
+
+  <form id="panel" autocomplete="off">
+    <header>
+      <h1>Anytown</h1>
+      <p>Travel posters of any town on Earth. Real hills, real water and real buildings, drawn from open maps. <a href="https://github.com/lichingngamba/anytown">Open source on GitHub</a></p>
+    </header>
+
+    <div id="search">
+      <label for="find">Which town?</label>
+      <div class="box">
+        <input id="find" type="text" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list" enterkeyhint="search" spellcheck="false" placeholder="Your home town">
+        <button type="button" id="surprise">Surprise me</button>
+      </div>
+      <ul id="found" role="listbox" aria-label="Towns" hidden></ul>
+      <p class="hint" id="find-hint">You can also paste coordinates, or a link from Google Maps, Apple Maps or OpenStreetMap.</p>
+    </div>
+
+    <fieldset id="places" hidden>
+      <legend>Where to stand</legend>
+      <div class="choices" id="views"></div>
+    </fieldset>
+    <label class="check" id="names"><input type="checkbox" id="peaks"> Name the mountains</label>
+
+    <fieldset>
+      <legend>Colours</legend>
+      <div class="choices" id="palettes"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Sky</legend>
+      <div class="choices" id="skies"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Size</legend>
+      <div class="choices" id="formats"></div>
+    </fieldset>
+
+    <details id="look">
+      <summary>Look around</summary>
+      <p class="hint">You can also drag the poster left and right.</p>
+      <div class="slider"><label for="az">Direction</label><output for="az"></output><input type="range" id="az" min="0" max="359" step="1"></div>
+      <div class="slider"><label for="zoom">Zoom</label><output for="zoom"></output><input type="range" id="zoom" min="0" max="100" step="1"></div>
+      <div class="slider"><label for="eye">Height above the ground</label><output for="eye"></output><input type="range" id="eye" min="0" max="100" step="1"></div>
+      <div class="slider"><label for="stretch">Hills and houses</label><output for="stretch"></output><input type="range" id="stretch" min="1" max="2" step="0.05"></div>
+      <div class="steps" role="group" aria-label="Move where you stand">
+        <span>Walk</span>
+        <button type="button" data-walk="forward">Closer</button><button type="button" data-walk="back">Further away</button><button type="button" data-walk="left">Left</button><button type="button" data-walk="right">Right</button>
+      </div>
+      <button type="button" id="sun">Sun to the other side</button>
+    </details>
+
+    <details id="words">
+      <summary>Change the words</summary>
+      <label for="title">Title</label><input id="title" type="text" maxlength="60">
+      <label for="caption">Line below</label><input id="caption" type="text" maxlength="60">
+      <label class="check"><input type="checkbox" id="where" checked> Show where you stand</label>
+    </details>
+
+    <div id="take">
+      <label for="print">Take it home</label>
+      <div class="box"><select id="print"></select><button type="button" id="save" class="strong">Download picture</button></div>
+      <div class="box"><button type="button" id="save-svg">Download SVG</button><button type="button" id="share">Copy link</button><button type="button" id="share-picture" hidden>Share picture</button></div>
+      <p class="hint" id="take-hint">An SVG file can be printed at any size and edited in Inkscape or Illustrator.</p>
+    </div>
+  </form>
+</main>
+
+<section id="gallery" aria-labelledby="gallery-title">
+  <h2 id="gallery-title">Places to start</h2>
+  <div id="examples"></div>
+</section>
+
+<section id="about">
+  <div>
+    <h2>What is real, what is made up</h2>
+    <p><b>Real:</b> the shape of the land, rivers, lakes and sea, woods and fields, where every mapped building stands, its outline and, where people recorded it, its height. The view is worked out for the exact spot you stand on, including the curve of the Earth.</p>
+    <p><b>Made up:</b> single trees, windows, roofs, church towers and bridges, how far down the snow reaches, where the sun is, and the dark hill at the bottom. Where a town has streets on the map but no houses yet, we sketch some along the real streets and say so. In some famous places everything is drawn taller than it is, up to 1.4 times: “Look around” shows how much.</p>
+  </div>
+  <div>
+    <h2>Does your town look empty?</h2>
+    <p>The buildings come from OpenStreetMap, the map that everybody can edit. If your street is missing, you can <a href="https://www.openstreetmap.org/fixthemap">draw it yourself</a>. It shows up here within a few weeks.</p>
+    <h2>Free to use</h2>
+    <p>Print the posters, hang them up, give them away or sell them. The licences of the maps ask you to keep the small credit line on the print, and to show it where you sell prints. The code is <a href="https://github.com/lichingngamba/anytown">on GitHub</a>. Colour sets, famous buildings and better places to stand are easy to add, even if you have never seen the code.</p>
+  </div>
+</section>
+
+<footer>
+  <p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, served by <a href="https://openfreemap.org">OpenFreeMap</a> in the <a href="https://openmaptiles.org">OpenMapTiles</a> format. Heights from <a href="https://mapterhorn.com/attribution">Mapterhorn and its sources</a> or, when that server is down, from <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles on AWS</a>. Town names from <a href="https://www.geonames.org">GeoNames</a>, shortened (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Lettering in League Gothic and Josefin Sans.</p>
+  <p>The search and the drawing happen on your computer, without cookies or statistics. Your browser fetches the pieces of the map from these services, so they can see your IP address and which area you look at, as on any web map.</p>
+</footer>
+
+<noscript><p class="noscript">This page draws posters in your browser, so it needs JavaScript.</p></noscript>
+</body>
+</html>

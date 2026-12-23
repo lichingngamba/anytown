@@ -1,0 +1,7 @@
+# posters made with the command line tool
+/*.svg
+!/icon.svg
+# map tiles kept by tools/serve.py --cache
+/tile-cache/
+node_modules/
+__pycache__/

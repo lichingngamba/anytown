@@ -1,0 +1,6 @@
+# The same line ends everywhere, also on Windows
+* text=auto eol=lf
+
+# Made by the scripts in tools, so nobody has to read the changes line by line
+data/towns-*.txt linguist-generated
+data/letters.json linguist-generated

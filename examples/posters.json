@@ -1,0 +1,20 @@
+[
+  {"name": "Matterhorn", "file": "matterhorn.webp", "link": "#title=Matterhorn&below=Valais+·+Switzerland&town=45.976,7.659,CH&at=46.0207,7.7491&look=225&wide=32&up=60&far=4000&colours=winter&sky=glow"},
+  {"name": "Monument Valley", "file": "monument-valley.webp", "link": "#title=Monument+Valley&below=Utah+·+United+States&town=36.983,-110.1,US&at=36.9835,-110.1124&look=82&wide=56&up=20&far=4000&colours=canyon&sky=rays"},
+  {"name": "Mont-Saint-Michel", "file": "mont-saint-michel.webp", "link": "#title=Mont-Saint-Michel&below=Normandy+·+France&town=48.636,-1.511,FR&at=48.627,-1.5095&look=353&wide=24&up=20&far=3000&colours=coast&sky=rays"},
+  {"name": "Innsbruck", "file": "innsbruck.webp", "link": "#title=Innsbruck&below=Tyrol+·+Austria&town=47.263,11.395,AT&at=47.25171,11.39018&look=345&wide=42&up=45&far=5000&sun=left&colours=dusk&sky=bands"},
+  {"name": "Haarlem", "file": "haarlem.webp", "link": "#title=Haarlem&below=North+Holland+·+Netherlands&town=52.381,4.637,NL&at=52.38315,4.64479&look=217&wide=34&up=42&far=3000&colours=morning&sky=clouds"},
+  {"name": "Tokyo", "file": "tokyo.webp", "link": "#title=Tokyo&below=Japan&town=35.69,139.692,JP&at=35.7305,139.86&look=246&wide=16.5&up=130&tall=1.3&far=8000&sun=right&colours=night&sky=bands"},
+  {"name": "Rio de Janeiro", "file": "rio-de-janeiro.webp", "link": "#title=Rio+de+Janeiro&below=Brazil&town=-22.906,-43.182,BR&at=-22.95284,-43.21467&look=80.7&wide=26&up=231&far=7500&sun=left&colours=morning&sky=bands"},
+  {"name": "Mount Fuji", "file": "mount-fuji.webp", "link": "#title=Mount+Fuji&below=Japan&town=35.361,138.728,JP&at=35.5262,138.744&look=184&wide=40&up=70&far=6000&colours=blossom&sky=glow"},
+  {"name": "Kilimanjaro", "file": "kilimanjaro.webp", "link": "#title=Kilimanjaro&below=Tanzania&town=-3.076,37.353,TZ&at=-2.69,37.25&look=165&wide=38&up=45&tall=1.3&far=4000&colours=dusk&sky=rings"},
+  {"name": "Sydney", "file": "sydney.webp", "link": "#title=Sydney&below=New+South+Wales+·+Australia&town=-33.868,151.207,AU&at=-33.8622,151.2208&look=319&wide=28&up=20&far=4000&sun=right&colours=coast&sky=clouds"},
+  {"name": "New York City", "file": "new-york-city.webp", "link": "#title=New+York+City&below=New+York+·+United+States&town=40.714,-74.006,US&at=40.7046,-73.9893&look=280&wide=46&up=45&far=4500&sun=left&colours=night&sky=glow"},
+  {"name": "Agra", "file": "agra.webp", "link": "#title=Agra&below=Uttar+Pradesh+·+India&town=27.183,78.017,IN&at=27.1777,78.0421&look=180&wide=44&up=25&far=3000&sun=right&colours=blossom&sky=bands"},
+  {"name": "Yosemite Valley", "file": "yosemite-valley.webp", "link": "#title=Yosemite+Valley&below=California+·+United+States&town=37.722,-119.646,US&at=37.7156,-119.677&look=76&wide=50&up=40&far=4000&colours=forest&sky=glow"},
+  {"name": "Paris", "file": "paris.webp", "link": "#title=Paris&below=%C3%8Ele-de-France+·+France&town=48.853,2.349,FR&at=48.863,2.2872&look=135&wide=37&up=72&far=5000&colours=dusk&sky=glow"},
+  {"name": "Reine", "file": "reine.webp", "link": "#title=Reine&below=Nordland+·+Norway&town=67.932,13.09,NO&at=67.92526,13.09&look=0&wide=34&up=92&far=3950&colours=ink&sky=bands"},
+  {"name": "Sedona", "file": "sedona.webp", "link": "#title=Sedona&below=Arizona+·+United+States&town=34.87,-111.761,US&at=34.86348,-111.76313&look=15&wide=34&up=127&far=3950&colours=canyon&sky=clouds"},
+  {"name": "San Francisco", "file": "san-francisco.webp", "link": "#title=San+Francisco&below=California+·+United+States&town=37.775,-122.419,US&at=37.8285,-122.491&look=114.5&wide=24&up=120&tall=1.15&far=9000&sun=right&colours=morning&sky=glow"},
+  {"name": "Queenstown", "file": "queenstown.webp", "link": "#title=Queenstown&below=Otago+·+New+Zealand&town=-45.03,168.663,NZ&at=-45.04081,168.6783&look=315&wide=35&up=112&far=4900&colours=coast&sky=bands"}
+]

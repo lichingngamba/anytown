@@ -1,0 +1,242 @@
+{
+  "ideas": [
+    "Hallstatt,AT",
+    "Zermatt,CH",
+    "Reine,NO",
+    "Tromsø,NO",
+    "Positano,IT",
+    "Bled,SI",
+    "Kotor,ME",
+    "Dubrovnik,HR",
+    "Banff,CA",
+    "Telluride,US",
+    "Juneau,US",
+    "Ushuaia,AR",
+    "Cusco,PE",
+    "Pokhara,NP",
+    "Queenstown,NZ",
+    "Fujikawaguchiko,JP",
+    "Yangshuo,CN",
+    "Salzburg,AT",
+    "Bergen,NO",
+    "Sedona,US",
+    "Chamonix-Mont-Blanc,FR",
+    "Leh,IN",
+    "Lauterbrunnen,CH",
+    "Manarola,IT",
+    "Namche Bazaar,NP"
+  ],
+  "views": {
+    "Agra,IN": [
+      { "from": "Across the Yamuna", "sights": ["Taj Mahal"], "lat": 27.1777, "lon": 78.0421, "az": 180, "fov": 44, "eye": 25, "reach": 3000, "sun": 1 },
+      { "from": "From the garden", "sights": ["Taj Mahal"], "lat": 27.17204, "lon": 78.0422, "az": 358.94, "fov": 35, "eye": 30, "reach": 3000, "sun": -1 }
+    ],
+    "Amsterdam,NL": [
+      { "from": "From the Prinsengracht", "sights": ["Westerkerk"], "lat": 52.3722, "lon": 4.88275, "az": 7, "fov": 40, "eye": 28, "reach": 3000 },
+      { "from": "From the Damrak", "lat": 52.3768, "lon": 4.8989, "az": 210, "fov": 44, "eye": 16, "reach": 3000, "sun": 1 }
+    ],
+    "Athens,GR": [
+      { "from": "From Philopappos Hill", "sights": ["Acropolis"], "lat": 37.9673, "lon": 23.7213, "az": 44.5, "fov": 25, "eye": 18, "reach": 4500, "sun": 1 },
+      { "from": "From Lycabettus", "sights": ["Acropolis"], "lat": 37.98162, "lon": 23.74279, "az": 231, "fov": 14.5, "eye": 14, "reach": 6000, "sun": 1 }
+    ],
+    "Barcelona,ES": [
+      { "from": "From Sant Pau", "sights": ["Sagrada Família"], "lat": 41.4117, "lon": 2.1744, "az": 180.5, "fov": 26, "eye": 60, "reach": 6000 },
+      { "from": "From Torre Glòries", "sights": ["Sagrada Família"], "lat": 41.4035, "lon": 2.1895, "az": 271.5, "fov": 23, "eye": 125, "reach": 5500 }
+    ],
+    "Berlin,DE": [
+      { "from": "Brandenburg Gate", "sights": ["Brandenburg Gate"], "lat": 52.51635, "lon": 13.3758, "az": 89.5, "fov": 36, "eye": 12, "reach": 4500, "sun": 1, "horizon": 0.675 },
+      { "from": "Museum Island and Spree", "sights": ["Museum Island", "Berlin TV Tower"], "lat": 52.5228, "lon": 13.3912, "az": 113, "fov": 43, "eye": 40, "reach": 4500, "sun": 1 }
+    ],
+    "Cape Town,ZA": [
+      { "from": "From Table Bay", "sights": ["Table Mountain"], "lat": -33.898, "lon": 18.435, "az": 201, "fov": 57, "eye": 60, "reach": 6000, "stretch": 1.4, "sun": -1 },
+      { "from": "From Signal Hill", "sights": ["Table Mountain"], "lat": -33.919, "lon": 18.41, "az": 170, "fov": 60, "eye": 60, "reach": 5000, "stretch": 1.2, "sun": -1 }
+    ],
+    "Chamonix-Mont-Blanc,FR": [
+      { "from": "Aiguille du Midi", "sights": ["Mont Blanc", "Aiguille du Midi"], "lat": 45.9325, "lon": 6.869, "az": 186, "fov": 46, "eye": 60, "reach": 4500 },
+      { "from": "Along the Arve", "sights": ["Mont Blanc"], "lat": 45.93, "lon": 6.872, "az": 195, "fov": 50, "eye": 70, "reach": 4500 }
+    ],
+    "Chicago,US": [
+      { "from": "From North Avenue Beach", "lat": 41.9115, "lon": -87.6225, "az": 178, "fov": 44, "eye": 45, "reach": 5000, "sun": 1 },
+      { "from": "From the lake", "lat": 41.864, "lon": -87.596, "az": 307, "fov": 34, "eye": 40, "reach": 5000, "sun": -1 }
+    ],
+    "Denali,US": [
+      { "from": "From Wonder Lake", "lat": 63.48, "lon": -150.89, "az": 190, "fov": 28, "eye": 330, "reach": 3000 }
+    ],
+    "Denver,US": [
+      { "from": "From City Park", "lat": 39.74761, "lon": -104.9412, "az": 262.5, "fov": 24, "eye": 60, "reach": 6000, "stretch": 1.3 },
+      { "from": "Over the State Capitol", "lat": 39.7387, "lon": -104.9773, "az": 283.5, "fov": 40, "eye": 54, "reach": 6000, "stretch": 1.2 }
+    ],
+    "Dubai,AE": [
+      { "from": "Burj Khalifa from the sea", "sights": ["Burj Khalifa"], "lat": 25.227, "lon": 55.234, "az": 129.6, "fov": 15, "eye": 40, "reach": 7000, "sun": 1 },
+      { "from": "Burj Al Arab from the sea", "sights": ["Burj Al Arab"], "lat": 25.1335, "lon": 55.177, "az": 49, "fov": 32, "eye": 45, "reach": 9000, "sun": -1 }
+    ],
+    "Edinburgh,GB": [
+      { "from": "From Princes Street Gardens", "sights": ["Edinburgh Castle"], "lat": 55.9512, "lon": -3.2045, "az": 132, "fov": 46, "eye": 36, "reach": 3000, "sun": 1 },
+      { "from": "From Calton Hill", "sights": ["Edinburgh Castle"], "lat": 55.9549, "lon": -3.1824, "az": 243.8, "fov": 25, "eye": 18, "reach": 5000 }
+    ],
+    "El Chaltén,AR": [
+      { "from": "Fitz Roy", "sights": ["Fitz Roy"], "lat": -49.372, "lon": -72.82, "az": 306, "fov": 30, "eye": 90, "reach": 7000 }
+    ],
+    "Florence,IT": [
+      { "from": "From Piazzale Michelangelo", "sights": ["Florence Cathedral"], "lat": 43.76289, "lon": 11.26457, "az": 325, "fov": 26, "eye": 25, "reach": 4500, "sun": -1 },
+      { "from": "From Ponte Santa Trinita", "sights": ["Ponte Vecchio"], "lat": 43.76878, "lon": 11.2502, "az": 110, "fov": 35, "eye": 18, "reach": 3000, "sun": 1 }
+    ],
+    "Grand Canyon,US": [
+      { "from": "From Mather Point", "lat": 36.06, "lon": -112.108, "az": 18, "fov": 58, "eye": 60, "reach": 3000 }
+    ],
+    "Haarlem,NL": [
+      { "from": "Across the Spaarne", "lat": 52.38315, "lon": 4.64479, "az": 217, "fov": 34, "eye": 42, "reach": 3000 },
+      { "from": "From the south", "lat": 52.3752, "lon": 4.6405, "az": 348, "fov": 30, "eye": 55, "reach": 3000 }
+    ],
+    "Hong Kong,HK": [
+      { "from": "From Tsim Sha Tsui", "lat": 22.2936, "lon": 114.17, "az": 221, "fov": 45, "eye": 38, "reach": 4000, "sun": -1 },
+      { "from": "From Victoria Peak", "sights": ["Victoria Peak"], "lat": 22.2711, "lon": 114.15, "az": 34.5, "fov": 46, "eye": 140, "reach": 6000, "sun": -1 }
+    ],
+    "Honolulu,US": [
+      { "from": "Waikiki and Diamond Head", "sights": ["Diamond Head", "Waikīkī"], "lat": 21.2791, "lon": -157.8421, "az": 114.5, "fov": 35, "eye": 45, "reach": 5500, "stretch": 1.3 },
+      { "from": "From Diamond Head", "sights": ["Diamond Head"], "lat": 21.2596, "lon": -157.8118, "az": 318, "fov": 29, "eye": 50, "reach": 8500, "stretch": 1.2 }
+    ],
+    "Innsbruck,AT": [
+      { "from": "The Nordkette from the south", "sights": ["Nordkette"], "lat": 47.25171, "lon": 11.39018, "az": 345, "fov": 42, "eye": 45, "reach": 5000, "sun": -1 }
+    ],
+    "Istanbul,TR": [
+      { "from": "From Üsküdar", "sights": ["Hagia Sophia", "Blue Mosque", "Maiden's Tower"], "lat": 41.023, "lon": 29.0065, "az": 229.5, "fov": 22, "eye": 18, "reach": 5000, "sun": 1 },
+      { "from": "From Ortaköy", "sights": ["Ortaköy Mosque", "Bosphorus Bridge"], "lat": 41.0451, "lon": 29.025, "az": 40, "fov": 37, "eye": 18, "reach": 5000, "sun": 1 }
+    ],
+    "K2,PK": [
+      { "from": "From Concordia", "lat": 35.748, "lon": 76.515, "az": 0, "fov": 42, "eye": 80, "reach": 3000 }
+    ],
+    "Kilimanjaro,TZ": [
+      { "from": "From Amboseli", "lat": -2.69, "lon": 37.25, "az": 165, "fov": 38, "eye": 45, "reach": 4000, "stretch": 1.3 },
+      { "from": "From Moshi", "lat": -3.31, "lon": 37.32, "az": 5, "fov": 44, "eye": 60, "reach": 4000 }
+    ],
+    "Kyoto,JP": [
+      { "from": "From the Higashiyama hills", "sights": ["Yasaka Pagoda"], "lat": 34.9989, "lon": 135.7812, "az": 250, "fov": 33, "eye": 16, "reach": 4500, "sun": 1 },
+      { "from": "To-ji and Mount Hiei", "sights": ["To-ji"], "lat": 34.9776, "lon": 135.74656, "az": 43, "fov": 30, "eye": 30, "reach": 4500, "sun": 1 }
+    ],
+    "Lisbon,PT": [
+      { "from": "From Belém", "sights": ["Belém Tower"], "lat": 38.69147, "lon": -9.2178, "az": 92, "fov": 40, "eye": 18, "reach": 6500, "sun": -1 },
+      { "from": "From Almada", "sights": ["Ponte 25 de Abril"], "lat": 38.6803, "lon": -9.17, "az": 333, "fov": 52, "eye": 50, "reach": 6000 }
+    ],
+    "London,GB": [
+      { "from": "From the South Bank", "sights": ["Big Ben"], "lat": 51.5022, "lon": -0.12, "az": 231.5, "fov": 41, "eye": 30, "reach": 3500 },
+      { "from": "From Wapping", "sights": ["Tower Bridge", "The Shard", "St Paul's Cathedral"], "lat": 51.504, "lon": -0.0685, "az": 288.5, "fov": 45, "eye": 28, "reach": 4500 }
+    ],
+    "Los Angeles,US": [
+      { "from": "Downtown and the mountains", "lat": 34.0235, "lon": -118.305, "az": 55, "fov": 25, "eye": 85, "reach": 8500, "stretch": 1.35 },
+      { "from": "Behind Griffith Observatory", "sights": ["Griffith Observatory"], "lat": 34.12053, "lon": -118.30292, "az": 142.3, "fov": 31, "eye": 70, "reach": 9000, "stretch": 1.3, "horizon": 0.57 }
+    ],
+    "Machu Picchu,PE": [
+      { "from": "From the terraces", "lat": -13.1652, "lon": -72.5452, "az": 352, "fov": 46, "eye": 25, "reach": 2500 }
+    ],
+    "Matterhorn,CH": [
+      { "from": "From Zermatt", "sights": ["Zermatt"], "lat": 46.0207, "lon": 7.7491, "az": 225, "fov": 32, "eye": 60, "reach": 4000 }
+    ],
+    "Milford Sound,NZ": [
+      { "from": "Mitre Peak across the water", "sights": ["Mitre Peak"], "lat": -44.664, "lon": 167.912, "az": 308, "fov": 50, "eye": 30, "reach": 3000 }
+    ],
+    "Mont-Saint-Michel,FR": [
+      { "from": "From the causeway", "lat": 48.627, "lon": -1.5095, "az": 353, "fov": 24, "eye": 20, "reach": 3000 },
+      { "from": "From the west", "lat": 48.6225, "lon": -1.517, "az": 14, "fov": 20, "eye": 25, "reach": 3500 }
+    ],
+    "Monument Valley,US": [
+      { "from": "From the visitor centre", "lat": 36.9835, "lon": -110.1124, "az": 82, "fov": 56, "eye": 20, "reach": 4000 }
+    ],
+    "Mount Everest,NP": [
+      { "from": "From Kala Patthar", "lat": 27.9958, "lon": 86.8284, "az": 97, "fov": 48, "eye": 60, "reach": 4000 }
+    ],
+    "Mount Fuji,JP": [
+      { "from": "From Lake Kawaguchi", "lat": 35.5262, "lon": 138.744, "az": 184, "fov": 40, "eye": 70, "reach": 6000 }
+    ],
+    "Mount Rainier,US": [
+      { "from": "From Reflection Lakes", "lat": 46.7675, "lon": -121.73, "az": 346, "fov": 44, "eye": 40, "reach": 3000 }
+    ],
+    "Munich,DE": [
+      { "from": "Old town and the Alps", "sights": ["Frauenkirche"], "lat": 48.1525, "lon": 11.582, "az": 202, "fov": 17, "eye": 60, "reach": 4000, "stretch": 1.3, "sun": -1, "horizon": 0.68 },
+      { "from": "Olympic Park", "sights": ["Olympiapark"], "lat": 48.1697, "lon": 11.5516, "az": 8.5, "fov": 56, "eye": 12, "reach": 4000, "sun": -1 }
+    ],
+    "Naples,IT": [
+      { "from": "From San Martino", "sights": ["Vesuvius"], "lat": 40.8437, "lon": 14.2408, "az": 98.5, "fov": 34, "eye": 60, "reach": 6000, "sun": 1 },
+      { "from": "From Posillipo", "sights": ["Vesuvius"], "lat": 40.8283, "lon": 14.2171, "az": 85, "fov": 34, "eye": 60, "reach": 6000, "sun": -1 }
+    ],
+    "Neuschwanstein,DE": [
+      { "from": "From above Marienbrücke", "lat": 47.5534, "lon": 10.7487, "az": 9, "fov": 32, "eye": 45, "reach": 3000 }
+    ],
+    "New York City,US": [
+      { "from": "From the harbour", "sights": ["Statue of Liberty", "Manhattan"], "lat": 40.68446, "lon": -74.04892, "az": 45, "fov": 34, "eye": 45, "reach": 6000, "sun": 1 },
+      { "from": "From Brooklyn", "sights": ["Brooklyn Bridge", "Manhattan"], "lat": 40.7046, "lon": -73.9893, "az": 280, "fov": 46, "eye": 45, "reach": 4500, "sun": -1 }
+    ],
+    "Paris,FR": [
+      { "from": "From the Trocadéro", "sights": ["Eiffel Tower"], "lat": 48.863, "lon": 2.2872, "az": 135, "fov": 37, "eye": 72, "reach": 5000 },
+      { "from": "From the Pont de la Tournelle", "sights": ["Notre-Dame de Paris"], "lat": 48.8505, "lon": 2.3563, "az": 295, "fov": 37, "eye": 36, "reach": 5500 }
+    ],
+    "Prague,CZ": [
+      { "from": "Vltava and Prague Castle", "sights": ["Prague Castle"], "lat": 50.0838, "lon": 14.4136, "az": 316, "fov": 34, "eye": 28, "reach": 3500, "sun": 1 },
+      { "from": "Bridges from Letná", "sights": ["Charles Bridge"], "lat": 50.0925, "lon": 14.4125, "az": 180, "fov": 44, "eye": 80, "reach": 4500, "sun": -1 }
+    ],
+    "Rio de Janeiro,BR": [
+      { "from": "Behind Christ the Redeemer", "sights": ["Christ the Redeemer"], "lat": -22.95284, "lon": -43.21467, "az": 80.7, "fov": 26, "eye": 231, "reach": 7500, "sun": -1 },
+      { "from": "From the Dona Marta lookout", "sights": ["Sugarloaf Mountain"], "lat": -22.9455, "lon": -43.1965, "az": 97, "fov": 36, "eye": 40, "reach": 5500, "stretch": 1.2, "sun": 1 }
+    ],
+    "Rome,IT": [
+      { "from": "From Ponte Umberto", "sights": ["St. Peter's Basilica", "Castel Sant'Angelo", "Vatican City"], "lat": 41.90215, "lon": 12.4712, "az": 276, "fov": 34, "eye": 22, "reach": 4000, "sun": 1 },
+      { "from": "From the Vittoriano", "sights": ["Colosseum"], "lat": 41.8943, "lon": 12.4839, "az": 123.6, "fov": 25, "eye": 62, "reach": 4000, "sun": 1 }
+    ],
+    "San Francisco,US": [
+      { "from": "From the Marin Headlands", "sights": ["Golden Gate Bridge"], "lat": 37.8285, "lon": -122.491, "az": 114.5, "fov": 24, "eye": 120, "reach": 9000, "stretch": 1.15, "sun": 1 },
+      { "from": "Across the Bay Bridge", "sights": ["Bay Bridge"], "lat": 37.8015, "lon": -122.358, "az": 256, "fov": 34, "eye": 85, "reach": 6000, "stretch": 1.3 }
+    ],
+    "Seattle,US": [
+      { "from": "From Kerry Park", "sights": ["Space Needle"], "lat": 47.6289, "lon": -122.361, "az": 144.5, "fov": 26, "eye": 40, "reach": 6000, "stretch": 1.2 },
+      { "from": "Across Lake Union", "sights": ["Space Needle"], "lat": 47.6415, "lon": -122.3357, "az": 189.5, "fov": 40, "eye": 45, "reach": 5500, "stretch": 1.3 }
+    ],
+    "Singapore,SG": [
+      { "from": "From the Merlion", "sights": ["Marina Bay Sands"], "lat": 1.2868, "lon": 103.8545, "az": 113, "fov": 46, "eye": 40, "reach": 3000, "sun": -1 },
+      { "from": "From Marina Bay Sands", "lat": 1.2852, "lon": 103.8592, "az": 257, "fov": 50, "eye": 42, "reach": 3000, "sun": -1 }
+    ],
+    "Stockholm,SE": [
+      { "from": "City Hall from Södermalm", "sights": ["Stockholm City Hall"], "lat": 59.3205, "lon": 18.0585, "az": 346.5, "fov": 29, "eye": 25, "reach": 4000, "sun": -1 },
+      { "from": "Gamla Stan by the water", "sights": ["Gamla Stan"], "lat": 59.325, "lon": 18.0812, "az": 271, "fov": 40, "eye": 35, "reach": 3500, "sun": 1 }
+    ],
+    "Sydney,AU": [
+      { "from": "Across Farm Cove", "sights": ["Sydney Opera House", "Sydney Harbour Bridge"], "lat": -33.8622, "lon": 151.2208, "az": 319, "fov": 28, "eye": 20, "reach": 4000, "sun": 1 },
+      { "from": "From the harbour", "sights": ["Sydney Opera House"], "lat": -33.855, "lon": 151.221, "az": 234, "fov": 54, "eye": 24, "reach": 4000, "sun": 1 }
+    ],
+    "Tokyo,JP": [
+      { "from": "Across the Arakawa river", "sights": ["Tokyo Skytree"], "lat": 35.7305, "lon": 139.86, "az": 246, "fov": 16.5, "eye": 130, "reach": 8000, "stretch": 1.3, "sun": 1 },
+      { "from": "From Odaiba", "sights": ["Tokyo Tower", "Rainbow Bridge"], "lat": 35.6285, "lon": 139.7745, "az": 315, "fov": 21, "eye": 60, "reach": 6000, "sun": -1 }
+    ],
+    "Torres del Paine,CL": [
+      { "from": "From the lake", "lat": -51.064, "lon": -73.03, "az": 6, "fov": 46, "eye": 45, "reach": 3000 }
+    ],
+    "Tre Cime di Lavaredo,IT": [
+      { "from": "From the Locatelli hut", "lat": 46.6385, "lon": 12.3115, "az": 197, "fov": 46, "eye": 40, "reach": 3000 }
+    ],
+    "Uluru,AU": [
+      { "from": "From the north-west", "lat": -25.329, "lon": 131.006, "az": 118, "fov": 52, "eye": 22, "reach": 4000 }
+    ],
+    "Vancouver,CA": [
+      { "from": "Across False Creek", "lat": 49.2635, "lon": -123.1236, "az": 6, "fov": 37, "eye": 100, "reach": 5000, "stretch": 1.15 },
+      { "from": "Lions Gate Bridge", "sights": ["Lions Gate Bridge"], "lat": 49.3092, "lon": -123.1232, "az": 309, "fov": 46, "eye": 32, "reach": 6000, "stretch": 1.3 }
+    ],
+    "Venice,IT": [
+      { "from": "From San Giorgio", "sights": ["St. Mark's Square"], "lat": 45.4296, "lon": 12.3426, "az": 333, "fov": 30, "eye": 30, "reach": 4000, "sun": -1 },
+      { "from": "From St Mark's", "sights": ["San Giorgio Maggiore"], "lat": 45.4338, "lon": 12.3393, "az": 147, "fov": 28, "eye": 32, "reach": 4000, "sun": 1 }
+    ],
+    "Vienna,AT": [
+      { "from": "From the Belvedere", "sights": ["St. Stephen's Cathedral"], "lat": 48.1945, "lon": 16.3803, "az": 341.7, "fov": 14.5, "eye": 55, "reach": 5000, "stretch": 1.15, "sun": 1, "horizon": 0.67 },
+      { "from": "Prater and Ferris Wheel", "sights": ["Prater"], "lat": 48.2185, "lon": 16.39335, "az": 144, "fov": 34, "eye": 28, "reach": 4500, "sun": 1, "horizon": 0.63 }
+    ],
+    "Washington,US": [
+      { "from": "From the Lincoln Memorial", "sights": ["Washington Monument"], "lat": 38.88929, "lon": -77.049, "az": 89.06, "fov": 31, "eye": 30, "reach": 4000, "sun": 1 },
+      { "from": "From the Capitol lawn", "sights": ["United States Capitol"], "lat": 38.88979, "lon": -77.0128, "az": 90, "fov": 46, "eye": 25, "reach": 2000, "sun": -1, "horizon": 0.6 }
+    ],
+    "Yosemite Valley,US": [
+      { "from": "From Tunnel View", "lat": 37.7156, "lon": -119.677, "az": 76, "fov": 50, "eye": 40, "reach": 4000 }
+    ],
+    "Zürich,CH": [
+      { "from": "Limmat, lake and Alps", "sights": ["Grossmünster"], "lat": 47.3785, "lon": 8.541, "az": 170, "fov": 32, "eye": 85, "reach": 5000, "stretch": 1.2, "sun": -1 },
+      { "from": "From Lake Zürich", "sights": ["Grossmünster"], "lat": 47.3635, "lon": 8.5427, "az": 0.5, "fov": 27, "eye": 26, "reach": 3500, "sun": 1 }
+    ]
+  }
+}

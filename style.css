@@ -1,0 +1,615 @@
+@font-face {
+  font-family: "League Gothic";
+  src: url(fonts/league-gothic.woff2) format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Anytown Small";
+  src: url(fonts/anytown-small.woff2) format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+/* The page wears the colours of the poster. controls.js sets these five when you pick a palette;
+   to begin with they match the first example. */
+:root {
+  --ink: #152b43;
+  --paper: #f7f3ea;
+  --wall: #e6e9e9;
+  --deep: #2a4763;
+  --line: #152b4333;
+  --gap: clamp(16px, 2.4vw, 36px);
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+html {
+  background: var(--wall);
+  transition: background 0.6s;
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  font:
+    400 17px / 1.45 "Anytown Small",
+    system-ui,
+    sans-serif;
+  transition: color 0.6s;
+}
+h1,
+h2 {
+  font-family: "League Gothic", "Arial Narrow", sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  margin: 0;
+}
+h2 {
+  font-size: 34px;
+}
+p {
+  margin: 0;
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+[hidden] {
+  display: none !important;
+}
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+#gallery :focus-visible,
+footer :focus-visible {
+  outline-color: var(--paper);
+}
+
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 430px);
+  min-height: 100vh;
+}
+
+/* The poster on the wall */
+#stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: var(--gap);
+}
+#frame {
+  --shape: 0.6667;
+  position: relative;
+  margin: 0;
+  aspect-ratio: var(--shape);
+  width: min(100%, (100vh - 2 * var(--gap) - 62px) * var(--shape));
+  box-shadow:
+    0 1px 2px #0003,
+    0 8px 18px -4px #0004,
+    0 30px 60px -18px #0006;
+  background: var(--paper);
+}
+#frame > * {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover; /* while a picture of another shape is being drawn */
+}
+#picture {
+  touch-action: pan-y pinch-zoom;
+  cursor: grab;
+}
+#picture.enlarged {
+  touch-action: auto;
+}
+#picture.turning {
+  cursor: grabbing;
+}
+#below {
+  min-height: 46px;
+  font-size: 15px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+#note {
+  font-size: 14px;
+  opacity: 0.8;
+}
+#status.wrong {
+  font-weight: 600;
+}
+#spoken {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* The controls */
+#panel {
+  background: var(--paper);
+  padding: var(--gap);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  transition: background 0.6s;
+}
+header h1 {
+  font-size: 84px;
+  line-height: 0.85;
+  margin-bottom: 12px;
+}
+header p {
+  max-width: 24em;
+}
+label,
+legend,
+.steps > span {
+  font-weight: 600;
+  font-size: 15px;
+}
+fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+legend {
+  padding: 0;
+  margin-bottom: 8px;
+}
+.hint {
+  font-size: 14px;
+  opacity: 0.78;
+  margin-top: 7px;
+}
+
+input[type="text"],
+select {
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  padding: 3px 12px 0;
+  background: transparent;
+  border: 2px solid var(--ink);
+  border-radius: 0;
+}
+input::placeholder {
+  color: inherit;
+  opacity: 0.75;
+}
+button {
+  height: 48px;
+  padding: 4px 16px 0;
+  background: transparent;
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+button:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+button.strong {
+  background: var(--ink);
+  color: var(--paper);
+}
+button.strong:hover {
+  background: var(--deep);
+  border-color: var(--deep);
+}
+button[disabled] {
+  opacity: 0.5;
+  cursor: default;
+}
+.box {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+.box > :first-child {
+  flex: 1;
+}
+
+#search {
+  position: relative;
+}
+#found {
+  position: absolute;
+  z-index: 5;
+  left: 0;
+  right: 0;
+  top: 80px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  box-shadow: 0 16px 30px -12px #0006;
+}
+#found li {
+  padding: 9px 12px 6px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+#found li + li {
+  border-top: 1px solid var(--line);
+}
+#found li small {
+  font-size: 14px;
+  opacity: 0.75;
+  text-align: right;
+}
+#found .message {
+  font-size: 15px;
+  opacity: 0.8;
+  cursor: default;
+}
+#found li[aria-selected="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* Rows of things to choose from */
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.choices label {
+  position: relative;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 14px;
+  text-align: center;
+  line-height: 1.2;
+}
+.choices input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+.choices .face {
+  display: block;
+  border: 2px solid transparent;
+  outline: 1px solid var(--line);
+  outline-offset: -2px;
+  margin-bottom: 6px;
+  background: var(--wall);
+  overflow: hidden;
+}
+.choices input:checked ~ .face {
+  border-color: var(--ink);
+  outline: 1px solid var(--paper);
+  outline-offset: -3px;
+}
+.choices input:checked ~ span:last-child {
+  font-weight: 700;
+}
+.choices input:focus-visible ~ .face {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+#views {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  overflow-wrap: anywhere;
+}
+#views .face {
+  aspect-ratio: 2 / 3;
+}
+#views label {
+  font-size: 13px;
+}
+#views b {
+  font-weight: inherit;
+  white-space: nowrap; /* no line break inside "south-west" */
+}
+#views b.long {
+  margin: 0 -8px; /* a little too wide for the picture above: "Prinsengracht" */
+}
+#views canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+#palettes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+}
+#palettes .face {
+  height: 46px;
+}
+#skies {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+}
+#skies .face {
+  aspect-ratio: 1;
+}
+#skies svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+#formats label {
+  padding: 0;
+}
+#formats .face {
+  display: grid;
+  place-items: center;
+  padding: 8px 13px 5px;
+  margin: 0;
+  background: transparent;
+}
+#formats input:checked ~ .face {
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 600;
+}
+
+details {
+  border-top: 2px solid var(--ink);
+  padding-top: 14px;
+}
+details + details {
+  margin-top: -4px;
+}
+summary {
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary::after {
+  content: "+";
+  font-size: 24px;
+  line-height: 0.9;
+}
+details[open] > summary::after {
+  content: "–";
+}
+details[open] > summary {
+  margin-bottom: 6px;
+}
+details > label:not(.check) {
+  display: block;
+  margin: 12px 0 6px;
+}
+.slider {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  margin-top: 14px;
+}
+.slider output {
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+.slider input {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 28px;
+  margin: 0;
+  accent-color: var(--ink);
+  cursor: pointer;
+}
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+}
+.steps > span {
+  margin-right: 6px;
+}
+.steps button {
+  height: 38px;
+  padding: 3px 11px 0;
+  font-size: 15px;
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  font-weight: 400;
+  font-size: 17px;
+  cursor: pointer;
+}
+.check input {
+  width: 20px;
+  height: 20px;
+  margin: 0 0 3px;
+  accent-color: var(--ink);
+}
+#sun {
+  height: 38px;
+  padding: 3px 11px 0;
+  font-size: 15px;
+  margin-top: 14px;
+}
+#take {
+  border-top: 2px solid var(--ink);
+  padding-top: 18px;
+}
+#take .box {
+  flex-wrap: wrap;
+}
+#take .box > * {
+  flex: 1;
+}
+#names {
+  margin: -10px 0 0;
+}
+
+/* Below the poster */
+#gallery {
+  background: var(--deep);
+  color: var(--paper);
+  padding: 56px var(--gap);
+  transition: background 0.6s;
+}
+#examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(170px, 42%), 1fr));
+  gap: 22px;
+  margin-top: 24px;
+}
+#examples a {
+  display: block;
+  transition: transform 0.25s;
+}
+#examples a:hover {
+  transform: translateY(-6px);
+}
+#examples img {
+  width: 100%;
+  height: auto;
+  display: block;
+  box-shadow: 0 14px 26px -10px #000a;
+}
+#about {
+  background: var(--paper);
+  padding: 56px var(--gap);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px 64px;
+}
+#about > div {
+  max-width: 38em;
+}
+#about h2 + p {
+  margin-top: 14px;
+}
+#about p + p {
+  margin-top: 12px;
+}
+#about p + h2 {
+  margin-top: 34px;
+}
+footer {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 26px var(--gap) 30px;
+  font-size: 14px;
+}
+footer p {
+  max-width: 70em;
+}
+.noscript {
+  padding: var(--gap);
+  font-weight: 600;
+  background: var(--paper);
+}
+
+@media (max-width: 860px) {
+  main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  main {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: var(--gap) var(--gap) 40px;
+    background: var(--paper);
+    min-height: 0;
+  }
+  #panel {
+    display: contents;
+  } /* search first, then the poster, then the rest */
+  header,
+  #search {
+    order: -1;
+  }
+  #stage {
+    position: static;
+    height: auto;
+    margin: 0 calc(-1 * var(--gap));
+    padding: var(--gap) var(--gap) 12px;
+    background: var(--wall);
+    transition: background 0.6s;
+  }
+  #frame {
+    width: min(100%, 78vh * var(--shape));
+  }
+  /* While you look around or change the words, a smaller poster stays in sight. */
+  main:has(#look[open], #words[open]) #stage {
+    position: sticky;
+    top: 0;
+    z-index: 4;
+    padding-block: 10px 6px;
+    gap: 6px;
+  }
+  main:has(#look[open], #words[open]) #frame {
+    width: min(100%, 40vh * var(--shape));
+  }
+  details {
+    scroll-margin-top: calc(40vh + 80px);
+  }
+  header h1 {
+    font-size: 68px;
+  }
+}
+/* On paper: only the poster, as large as the page. */
+@media print {
+  body > :not(main),
+  main > :not(#stage),
+  #below {
+    display: none !important;
+  }
+  main,
+  main:has(#look[open], #words[open]) #stage,
+  #stage {
+    display: block;
+    position: static;
+    height: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    background: none;
+  }
+  #frame,
+  main:has(#look[open], #words[open]) #frame {
+    width: min(100%, 98vh * var(--shape));
+    margin: auto;
+    box-shadow: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

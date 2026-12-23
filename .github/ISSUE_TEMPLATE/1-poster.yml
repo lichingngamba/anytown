@@ -1,0 +1,23 @@
+name: A poster looks wrong
+description: Something is missing, or stands where it should not
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link to the poster
+      description: Press "Copy link" on the page and paste it here.
+      placeholder: https://lichingngamba.github.io/anytown/#title=...
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+      description: And what does it look like in real life? You can drop a picture in here.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Safari on an iPad
