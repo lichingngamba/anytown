@@ -7,6 +7,12 @@
   "bin": {
     "anytown": "bin/anytown.js"
   },
+  "files": [
+    "bin",
+    "src",
+    "data",
+    "fonts"
+  ],
   "scripts": {
     "start": "python tools/serve.py --cache tile-cache",
     "test": "node --test"
